@@ -67,7 +67,7 @@
   {
     "id": "pg-5",
     "path": "/ndis-assist-personal-activities",
-    "type": "page",
+    "type": "service",
     "title": "NDIS Personal Care at Home in Melbourne | Ahsan Care",
     "seoTitle": "NDIS Personal Care at Home in Melbourne | Ahsan Care",
     "seoDescription": "Showering, dressing, toileting and mobility help at home under NDIS Assistance with Daily Personal Activities, with female or male workers on request.",
@@ -77,7 +77,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T03:55:58.258Z",
+    "updatedAt": "2026-12-15T03:58:14.806Z",
     "updatedBy": "alper"
   },
   {
