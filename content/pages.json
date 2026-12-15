@@ -1,7 +1,7 @@
 [
   {
     "id": "pg-1",
-    "path": "/home",
+    "path": "/",
     "type": "page",
     "title": "Home",
     "seoTitle": "Registered NDIS Provider | Ahsan Care, Derrimut VIC",
@@ -9,10 +9,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
-    "updatedAt": "2026-12-15T03:47:47.968Z",
+    "status": "published",
+    "updatedAt": "2026-12-15T03:48:58.360Z",
     "updatedBy": "alper",
     "createdAt": "2026-12-15T03:47:47.968Z",
-    "createdBy": "alper"
+    "createdBy": "alper",
+    "isHome": true
   }
 ]
