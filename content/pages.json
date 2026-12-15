@@ -83,7 +83,7 @@
   {
     "id": "pg-6",
     "path": "/ndis-price-limits-common-fees-whats-normal-whats-not",
-    "type": "page",
+    "type": "post",
     "title": "NDIS Price Limits and Support Worker Rates Explained",
     "seoTitle": "NDIS Price Limits and Support Worker Rates Explained",
     "seoDescription": "How NDIS price limits set support worker hourly rates, what weekend and public holiday rates look like, and which provider fees are normal or not.",
@@ -93,7 +93,7 @@
     "status": "draft",
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T03:55:58.258Z",
+    "updatedAt": "2026-12-15T03:58:49.435Z",
     "updatedBy": "alper"
   },
   {
