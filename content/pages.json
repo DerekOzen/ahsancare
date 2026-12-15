@@ -45,8 +45,9 @@
     "status": "draft",
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T03:55:58.258Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-15T04:00:45.842Z",
+    "updatedBy": "alper",
+    "category": "About"
   },
   {
     "id": "pg-4",
