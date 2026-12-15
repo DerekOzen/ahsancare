@@ -8,7 +8,33 @@
     "fonts": [
       "https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap"
     ],
-    "updatedAt": "2026-12-15T03:47:46.008Z"
+    "updatedAt": "2026-12-15T07:47:34.871Z",
+    "settings": {
+      "sticky": false,
+      "autoHide": false,
+      "scrollBreakpoint": 60,
+      "transparent": false,
+      "shadow": "none",
+      "mobileMenu": false,
+      "mobileBreakpoint": 900
+    },
+    "layout": {
+      "enabled": false,
+      "rows": [
+        {
+          "id": "row-b9fe36cf",
+          "left": [],
+          "center": [],
+          "right": [],
+          "bg": "#ffffff",
+          "color": "#0f172a",
+          "height": 64,
+          "hideMobile": false
+        }
+      ],
+      "accent": "#0f766e",
+      "maxWidth": 1200
+    }
   },
   {
     "id": "footer-1",
