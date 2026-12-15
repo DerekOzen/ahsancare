@@ -961,11 +961,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T07:06:50.219Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T07:06:50.219Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-15T07:07:58.079Z",
+    "updatedBy": "alper",
+    "category": "Legal"
   },
   {
     "id": "pg-61",
