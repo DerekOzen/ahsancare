@@ -42,10 +42,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T04:00:45.842Z",
+    "updatedAt": "2026-12-15T04:17:06.838Z",
     "updatedBy": "alper",
     "category": "About"
   },
@@ -59,10 +59,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T03:59:24.295Z",
+    "updatedAt": "2026-12-15T04:17:06.838Z",
     "updatedBy": "alper",
     "category": "Contact"
   },
@@ -92,10 +92,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T04:02:39.152Z",
+    "updatedAt": "2026-12-15T04:17:06.838Z",
     "updatedBy": "alper"
   },
   {
