@@ -270,10 +270,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T04:49:06.757Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T04:49:06.757Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-15T04:52:11.297Z",
+    "updatedBy": "alper",
+    "category": "Legal"
   }
 ]
