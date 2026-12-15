@@ -1,10 +1,10 @@
 {
-  "name": "Your Business",
-  "tagline": "Quality you can trust",
-  "phone": "",
-  "email": "",
-  "areas": "",
-  "hoursWeek": "Mon–Fri 9am–5pm",
+  "name": "Ahsan Care Provider",
+  "tagline": "Registered NDIS provider in Melbourne and Sydney",
+  "phone": "0433 650 084",
+  "email": "info@ahsancareprovider.com.au",
+  "areas": "Melbourne and Sydney",
+  "hoursWeek": "Monday to Friday, 9am to 5pm",
   "hoursSat": "Closed",
-  "siteUrl": ""
+  "siteUrl": "https://ahsancare.pages.dev"
 }
