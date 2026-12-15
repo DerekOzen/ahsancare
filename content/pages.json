@@ -18,7 +18,7 @@
   },
   {
     "id": "pg-2",
-    "path": "/ndis-provider-melbourne",
+    "path": "/vic/ndis-provider-melbourne",
     "type": "location",
     "title": "NDIS Provider in Melbourne, Derrimut Based | Ahsan Care",
     "seoTitle": "NDIS Provider in Melbourne, Derrimut Based | Ahsan Care",
@@ -26,10 +26,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T04:00:06.933Z",
+    "updatedAt": "2026-12-15T04:01:55.048Z",
     "updatedBy": "alper"
   },
   {
