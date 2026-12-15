@@ -108,11 +108,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T03:59:08.144Z",
+    "updatedAt": "2026-12-15T04:16:06.054Z",
     "updatedBy": "alper",
-    "category": "Other"
+    "category": "Other",
+    "noindex": true
   }
 ]
