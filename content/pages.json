@@ -639,10 +639,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "draft",
     "createdAt": "2026-12-15T06:36:18.715Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T07:46:12.065Z",
+    "updatedAt": "2026-12-17T05:28:42.583Z",
     "updatedBy": "alper"
   },
   {
