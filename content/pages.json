@@ -1773,5 +1773,37 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-17T04:26:08.902Z",
     "updatedBy": "alper"
+  },
+  {
+    "id": "pg-111",
+    "path": "/reviews",
+    "type": "page",
+    "title": "Reviews and Feedback | Ahsan Care",
+    "seoTitle": "Reviews and Feedback | Ahsan Care",
+    "seoDescription": "How to check Ahsan Care on the NDIS Commission register and how to give us feedback. We only publish reviews we can verify.",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T04:26:35.857Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-17T04:26:35.857Z",
+    "updatedBy": "alper"
+  },
+  {
+    "id": "pg-112",
+    "path": "/services",
+    "type": "page",
+    "title": "NDIS Services in Melbourne and Sydney | Ahsan Care",
+    "seoTitle": "NDIS Services in Melbourne and Sydney | Ahsan Care",
+    "seoDescription": "Every NDIS service Ahsan Care offers, grouped by support at home, in the community and supported living, with the registration group for each one.",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T04:26:35.857Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-17T04:26:35.857Z",
+    "updatedBy": "alper"
   }
 ]
