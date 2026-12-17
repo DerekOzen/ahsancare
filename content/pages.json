@@ -607,10 +607,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "draft",
     "createdAt": "2026-12-15T06:36:18.715Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T06:37:02.547Z",
+    "updatedAt": "2026-12-17T05:30:44.347Z",
     "updatedBy": "alper"
   },
   {
