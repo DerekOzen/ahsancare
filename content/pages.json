@@ -1157,11 +1157,12 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-3",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-17T04:05:09.843Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-17T04:05:09.843Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-17T04:11:38.530Z",
+    "updatedBy": "alper",
+    "isHome": false
   },
   {
     "id": "pg-73",
@@ -1173,10 +1174,11 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-3",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-17T04:05:09.843Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-17T04:05:09.843Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-17T04:11:38.530Z",
+    "updatedBy": "alper",
+    "isHome": false
   }
 ]
