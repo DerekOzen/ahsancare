@@ -14,7 +14,9 @@
     "updatedBy": "alper",
     "createdAt": "2026-12-15T03:47:47.968Z",
     "createdBy": "alper",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/ndis-provider-hero.webp",
+    "featuredImageAlt": "I heart NDIS, registered NDIS provider"
   },
   {
     "id": "pg-2",
@@ -48,7 +50,9 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
     "updatedBy": "alper",
-    "category": "About"
+    "category": "About",
+    "featuredImage": "/uploads/ahsan-care-provider-hero.webp",
+    "featuredImageAlt": "Support worker and a participant walking together on a path"
   },
   {
     "id": "pg-4",
@@ -65,7 +69,9 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
     "updatedBy": "alper",
-    "category": "Contact"
+    "category": "Contact",
+    "featuredImage": "/uploads/contact-ahsan-care-hero.webp",
+    "featuredImageAlt": "Smiling man taking a phone call at an office desk"
   },
   {
     "id": "pg-5",
@@ -81,7 +87,9 @@
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-personal-care-hero.webp",
+    "featuredImageAlt": "Support worker helping a man to stand up at home"
   },
   {
     "id": "pg-6",
@@ -97,7 +105,9 @@
     "createdAt": "2026-12-15T03:55:58.258Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-pricing-arrangements-hero.webp",
+    "featuredImageAlt": "Two men talking at an outdoor table"
   },
   {
     "id": "pg-7",
@@ -131,7 +141,9 @@
     "createdAt": "2026-12-15T04:49:06.757Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-home-care-hero.webp",
+    "featuredImageAlt": "Support worker making a bed in a bedroom"
   },
   {
     "id": "pg-9",
@@ -147,7 +159,9 @@
     "createdAt": "2026-12-15T04:49:06.757Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:38.948Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-photo.webp",
+    "featuredImageAlt": "A support worker and a woman holding a cup talking on a couch"
   },
   {
     "id": "pg-10",
@@ -180,7 +194,9 @@
     "createdAt": "2026-12-15T04:49:06.757Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-household-tasks-hero.webp",
+    "featuredImageAlt": "Support worker wiping a bathroom bench with a cloth and spray"
   },
   {
     "id": "pg-12",
@@ -196,7 +212,9 @@
     "createdAt": "2026-12-15T04:49:06.757Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-respite-hero.webp",
+    "featuredImageAlt": "Support worker and a woman sharing a snack at a table"
   },
   {
     "id": "pg-13",
@@ -212,7 +230,9 @@
     "createdAt": "2026-12-15T04:49:06.757Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-hero.webp",
+    "featuredImageAlt": "Two men talking at an outdoor table with an assistance dog beside them"
   },
   {
     "id": "pg-14",
@@ -228,7 +248,9 @@
     "createdAt": "2026-12-15T04:49:06.757Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-support-workers-hero.webp",
+    "featuredImageAlt": "Support worker and a smiling man choosing groceries together"
   },
   {
     "id": "pg-15",
@@ -244,7 +266,9 @@
     "createdAt": "2026-12-15T04:49:06.757Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/locations-photo.webp",
+    "featuredImageAlt": "Two men at a table under a park shelter with houses behind"
   },
   {
     "id": "pg-16",
@@ -260,7 +284,9 @@
     "createdAt": "2026-12-15T04:49:06.757Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:38.948Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/get-started-photo.webp",
+    "featuredImageAlt": "A support worker smiling at a participant who is holding a cup"
   },
   {
     "id": "pg-17",
@@ -277,7 +303,9 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
     "updatedBy": "alper",
-    "category": "Legal"
+    "category": "Legal",
+    "featuredImage": "/uploads/complaints-and-feedback-photo.webp",
+    "featuredImageAlt": "Two men talking across a table under a park shelter"
   },
   {
     "id": "pg-18",
@@ -293,7 +321,9 @@
     "createdAt": "2026-12-15T05:31:50.373Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/who-we-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant talking on a couch at home, with a wheelchair beside them"
   },
   {
     "id": "pg-19",
@@ -1048,7 +1078,9 @@
     "createdAt": "2026-12-15T07:39:12.209Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-hero.webp",
+    "featuredImageAlt": "Support worker and participant sharing a meal at a dining table"
   },
   {
     "id": "pg-64",
@@ -1064,7 +1096,9 @@
     "createdAt": "2026-12-15T07:39:12.209Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-brimbank-hero.webp",
+    "featuredImageAlt": "Support worker and participant talking over a meal at home"
   },
   {
     "id": "pg-65",
@@ -1097,7 +1131,9 @@
     "createdAt": "2026-12-15T07:39:12.209Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-household-maintenance-hero.webp",
+    "featuredImageAlt": "Support worker putting a bag into a wheelie bin beside a house"
   },
   {
     "id": "pg-67",
@@ -1113,7 +1149,9 @@
     "createdAt": "2026-12-15T07:39:12.209Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-group-centre-activities-hero.webp",
+    "featuredImageAlt": "Support worker and participant sharing a meal and talking"
   },
   {
     "id": "pg-68",
@@ -1129,7 +1167,9 @@
     "createdAt": "2026-12-15T07:39:12.209Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-card-transport.webp",
+    "featuredImageAlt": "Support worker helping a participant into a car"
   },
   {
     "id": "pg-69",
@@ -1230,7 +1270,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/autism-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant sitting at a table under a park shelter"
   },
   {
     "id": "pg-75",
@@ -1246,7 +1288,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-household-tasks-hero.webp",
+    "featuredImageAlt": "Support worker wiping a bathroom bench with a cloth and spray"
   },
   {
     "id": "pg-76",
@@ -1262,7 +1306,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-image-1.webp",
+    "featuredImageAlt": "Support worker cleaning a bathroom sink with a cloth"
   },
   {
     "id": "pg-77",
@@ -1278,7 +1324,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-gardening-hero.webp",
+    "featuredImageAlt": "Support worker kneeling by a wheelie bin in a back yard, holding a bag of garden waste"
   },
   {
     "id": "pg-78",
@@ -1294,7 +1342,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-household-maintenance-hero.webp",
+    "featuredImageAlt": "Support worker putting a bag into a wheelie bin beside a house"
   },
   {
     "id": "pg-79",
@@ -1310,7 +1360,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-household-tasks-image-1.webp",
+    "featuredImageAlt": "Man loading a washing machine at home"
   },
   {
     "id": "pg-80",
@@ -1326,7 +1378,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-image-1.webp",
+    "featuredImageAlt": "Support worker and a man choosing items together in a supermarket aisle"
   },
   {
     "id": "pg-81",
@@ -1342,7 +1396,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-image-2.webp",
+    "featuredImageAlt": "Support worker in an Ahsan Care polo shirt preparing food in a kitchen"
   },
   {
     "id": "pg-82",
@@ -1358,7 +1414,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/psychosocial-disability-hero.webp",
+    "featuredImageAlt": "A support worker smiling while talking with a participant at home"
   },
   {
     "id": "pg-83",
@@ -1374,7 +1432,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-home-care-hero.webp",
+    "featuredImageAlt": "Support worker making a bed in a bedroom"
   },
   {
     "id": "pg-84",
@@ -1390,7 +1450,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-pricing-arrangements-image-2.webp",
+    "featuredImageAlt": "Support worker moving a wheelie bin outside a home"
   },
   {
     "id": "pg-85",
@@ -1406,7 +1468,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-support-coordinators-hero.webp",
+    "featuredImageAlt": "A man on the phone at a desk with a laptop open"
   },
   {
     "id": "pg-86",
@@ -1422,7 +1486,9 @@
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-brimbank-image-1.webp",
+    "featuredImageAlt": "Support worker wiping down a bathroom bench"
   },
   {
     "id": "pg-87",
@@ -1438,7 +1504,9 @@
     "createdAt": "2026-12-17T04:24:02.029Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-image-1.webp",
+    "featuredImageAlt": "Support worker cleaning a bathroom sink with a cloth"
   },
   {
     "id": "pg-88",
@@ -1454,7 +1522,9 @@
     "createdAt": "2026-12-17T04:24:02.029Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-hero.webp",
+    "featuredImageAlt": "Two men talking at an outdoor table with an assistance dog beside them"
   },
   {
     "id": "pg-89",
@@ -1470,7 +1540,9 @@
     "createdAt": "2026-12-17T04:24:02.029Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-support-coordinators-hero.webp",
+    "featuredImageAlt": "A man on the phone at a desk with a laptop open"
   },
   {
     "id": "pg-90",
@@ -1486,7 +1558,9 @@
     "createdAt": "2026-12-17T04:24:02.029Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-card-transport.webp",
+    "featuredImageAlt": "Support worker helping a participant into a car"
   },
   {
     "id": "pg-91",
@@ -1502,7 +1576,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/locations-photo.webp",
+    "featuredImageAlt": "Two men at a table under a park shelter with houses behind"
   },
   {
     "id": "pg-92",
@@ -1534,7 +1610,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/get-started-photo.webp",
+    "featuredImageAlt": "A support worker smiling at a participant who is holding a cup"
   },
   {
     "id": "pg-94",
@@ -1550,7 +1628,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-photo.webp",
+    "featuredImageAlt": "A support worker and a woman holding a cup talking on a couch"
   },
   {
     "id": "pg-95",
@@ -1566,7 +1646,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-image-1.webp",
+    "featuredImageAlt": "Support worker and a man choosing items together in a supermarket aisle"
   },
   {
     "id": "pg-96",
@@ -1582,7 +1664,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-card-transport.webp",
+    "featuredImageAlt": "Support worker helping a participant into a car"
   },
   {
     "id": "pg-97",
@@ -1598,7 +1682,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/who-we-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant talking on a couch at home, with a wheelchair beside them"
   },
   {
     "id": "pg-98",
@@ -1614,7 +1700,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/autism-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant sitting at a table under a park shelter"
   },
   {
     "id": "pg-99",
@@ -1630,7 +1718,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-home-care-hero.webp",
+    "featuredImageAlt": "Support worker making a bed in a bedroom"
   },
   {
     "id": "pg-100",
@@ -1646,7 +1736,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/brain-injury-neurological-image-1.webp",
+    "featuredImageAlt": "A woman reading on a couch at home"
   },
   {
     "id": "pg-101",
@@ -1662,7 +1754,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/families-and-carers-hero.webp",
+    "featuredImageAlt": "A support worker listening to a woman on a couch at home"
   },
   {
     "id": "pg-102",
@@ -1742,7 +1836,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-hero.webp",
+    "featuredImageAlt": "Two men talking at an outdoor table with an assistance dog beside them"
   },
   {
     "id": "pg-107",
@@ -1758,7 +1854,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-support-workers-hero.webp",
+    "featuredImageAlt": "Support worker and a smiling man choosing groceries together"
   },
   {
     "id": "pg-108",
@@ -1806,7 +1904,9 @@
     "createdAt": "2026-12-17T04:25:21.677Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-household-tasks-hero.webp",
+    "featuredImageAlt": "Support worker wiping a bathroom bench with a cloth and spray"
   },
   {
     "id": "pg-111",
@@ -1838,7 +1938,9 @@
     "createdAt": "2026-12-17T04:26:35.857Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:38.948Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/disability-services-hero.webp",
+    "featuredImageAlt": "Support worker and a woman laughing together in a kitchen"
   },
   {
     "id": "pg-113",
@@ -1854,7 +1956,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-hero.webp",
+    "featuredImageAlt": "Support worker and participant sharing a meal at a dining table"
   },
   {
     "id": "pg-114",
@@ -1870,7 +1974,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-photo.webp",
+    "featuredImageAlt": "A support worker and a woman holding a cup talking on a couch"
   },
   {
     "id": "pg-115",
@@ -1886,7 +1992,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-116",
@@ -1902,7 +2010,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/disability-services-hero.webp",
+    "featuredImageAlt": "Support worker and a woman laughing together in a kitchen"
   },
   {
     "id": "pg-117",
@@ -1918,7 +2028,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-support-workers-hero.webp",
+    "featuredImageAlt": "Support worker and a smiling man choosing groceries together"
   },
   {
     "id": "pg-118",
@@ -1934,7 +2046,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/disability-services-hero.webp",
+    "featuredImageAlt": "Support worker and a woman laughing together in a kitchen"
   },
   {
     "id": "pg-119",
@@ -1950,7 +2064,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-image-1.webp",
+    "featuredImageAlt": "Support worker sharing a meal with a woman at a dining table"
   },
   {
     "id": "pg-120",
@@ -1966,7 +2082,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-photo.webp",
+    "featuredImageAlt": "A support worker and a woman holding a cup talking on a couch"
   },
   {
     "id": "pg-121",
@@ -1982,7 +2100,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-image-1.webp",
+    "featuredImageAlt": "Support worker and a man choosing items together in a supermarket aisle"
   },
   {
     "id": "pg-122",
@@ -1998,7 +2118,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/get-started-photo.webp",
+    "featuredImageAlt": "A support worker smiling at a participant who is holding a cup"
   },
   {
     "id": "pg-123",
@@ -2014,7 +2136,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-photo.webp",
+    "featuredImageAlt": "A support worker and a woman holding a cup talking on a couch"
   },
   {
     "id": "pg-124",
@@ -2030,7 +2154,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-125",
@@ -2046,7 +2172,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-image-1.webp",
+    "featuredImageAlt": "Support worker sharing a meal with a woman at a dining table"
   },
   {
     "id": "pg-126",
@@ -2062,7 +2190,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-hero.webp",
+    "featuredImageAlt": "Support worker and participant sharing a meal at a dining table"
   },
   {
     "id": "pg-127",
@@ -2078,7 +2208,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/locations-photo.webp",
+    "featuredImageAlt": "Two men at a table under a park shelter with houses behind"
   },
   {
     "id": "pg-128",
@@ -2094,7 +2226,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-hero.webp",
+    "featuredImageAlt": "Support worker and participant sharing a meal at a dining table"
   },
   {
     "id": "pg-129",
@@ -2110,7 +2244,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-brimbank-hero.webp",
+    "featuredImageAlt": "Support worker and participant talking over a meal at home"
   },
   {
     "id": "pg-130",
@@ -2126,7 +2262,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-131",
@@ -2142,7 +2280,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/who-we-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant talking on a couch at home, with a wheelchair beside them"
   },
   {
     "id": "pg-132",
@@ -2158,7 +2298,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-photo.webp",
+    "featuredImageAlt": "A support worker and a woman holding a cup talking on a couch"
   },
   {
     "id": "pg-133",
@@ -2174,7 +2316,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-respite-hero.webp",
+    "featuredImageAlt": "Support worker and a woman sharing a snack at a table"
   },
   {
     "id": "pg-134",
@@ -2190,7 +2334,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-135",
@@ -2206,7 +2352,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-support-workers-hero.webp",
+    "featuredImageAlt": "Support worker and a smiling man choosing groceries together"
   },
   {
     "id": "pg-136",
@@ -2222,7 +2370,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-brimbank-hero.webp",
+    "featuredImageAlt": "Support worker and participant talking over a meal at home"
   },
   {
     "id": "pg-137",
@@ -2238,7 +2388,9 @@
     "createdAt": "2026-12-17T04:27:56.807Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-respite-hero.webp",
+    "featuredImageAlt": "Support worker and a woman sharing a snack at a table"
   },
   {
     "id": "pg-138",
@@ -2254,7 +2406,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-image-1.webp",
+    "featuredImageAlt": "Support worker and a man choosing items together in a supermarket aisle"
   },
   {
     "id": "pg-139",
@@ -2270,7 +2424,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/locations-photo.webp",
+    "featuredImageAlt": "Two men at a table under a park shelter with houses behind"
   },
   {
     "id": "pg-140",
@@ -2286,7 +2442,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/get-started-photo.webp",
+    "featuredImageAlt": "A support worker smiling at a participant who is holding a cup"
   },
   {
     "id": "pg-141",
@@ -2302,7 +2460,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-hero.webp",
+    "featuredImageAlt": "Support worker and a participant walking together on a path"
   },
   {
     "id": "pg-142",
@@ -2318,7 +2478,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-143",
@@ -2334,7 +2496,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/who-we-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant talking on a couch at home, with a wheelchair beside them"
   },
   {
     "id": "pg-144",
@@ -2350,7 +2514,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-hero.webp",
+    "featuredImageAlt": "Support worker and participant sharing a meal at a dining table"
   },
   {
     "id": "pg-145",
@@ -2366,7 +2532,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-image-2.webp",
+    "featuredImageAlt": "Support worker and a participant walking with a guide dog along a suburban path"
   },
   {
     "id": "pg-146",
@@ -2382,7 +2550,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/disability-services-hero.webp",
+    "featuredImageAlt": "Support worker and a woman laughing together in a kitchen"
   },
   {
     "id": "pg-147",
@@ -2398,7 +2568,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/who-we-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant talking on a couch at home, with a wheelchair beside them"
   },
   {
     "id": "pg-148",
@@ -2414,7 +2586,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/locations-photo.webp",
+    "featuredImageAlt": "Two men at a table under a park shelter with houses behind"
   },
   {
     "id": "pg-149",
@@ -2430,7 +2604,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-respite-hero.webp",
+    "featuredImageAlt": "Support worker and a woman sharing a snack at a table"
   },
   {
     "id": "pg-150",
@@ -2446,7 +2622,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-hero.webp",
+    "featuredImageAlt": "Support worker and a participant walking together on a path"
   },
   {
     "id": "pg-151",
@@ -2462,7 +2640,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-152",
@@ -2478,7 +2658,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-image-2.webp",
+    "featuredImageAlt": "Support worker and a participant walking with a guide dog along a suburban path"
   },
   {
     "id": "pg-153",
@@ -2494,7 +2676,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/disability-services-hero.webp",
+    "featuredImageAlt": "Support worker and a woman laughing together in a kitchen"
   },
   {
     "id": "pg-154",
@@ -2510,7 +2694,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/get-started-photo.webp",
+    "featuredImageAlt": "A support worker smiling at a participant who is holding a cup"
   },
   {
     "id": "pg-155",
@@ -2526,7 +2712,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-hero.webp",
+    "featuredImageAlt": "Support worker and a participant walking together on a path"
   },
   {
     "id": "pg-156",
@@ -2542,7 +2730,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/locations-photo.webp",
+    "featuredImageAlt": "Two men at a table under a park shelter with houses behind"
   },
   {
     "id": "pg-157",
@@ -2558,7 +2748,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-support-workers-hero.webp",
+    "featuredImageAlt": "Support worker and a smiling man choosing groceries together"
   },
   {
     "id": "pg-158",
@@ -2574,7 +2766,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-image-2.webp",
+    "featuredImageAlt": "Support worker and a participant walking with a guide dog along a suburban path"
   },
   {
     "id": "pg-159",
@@ -2590,7 +2784,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-image-2.webp",
+    "featuredImageAlt": "Support worker and a participant walking with a guide dog along a suburban path"
   },
   {
     "id": "pg-160",
@@ -2606,7 +2802,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-support-workers-hero.webp",
+    "featuredImageAlt": "Support worker and a smiling man choosing groceries together"
   },
   {
     "id": "pg-161",
@@ -2622,7 +2820,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-photo.webp",
+    "featuredImageAlt": "A support worker and a woman holding a cup talking on a couch"
   },
   {
     "id": "pg-162",
@@ -2638,7 +2838,9 @@
     "createdAt": "2026-12-17T04:28:01.335Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-brimbank-hero.webp",
+    "featuredImageAlt": "Support worker and participant talking over a meal at home"
   },
   {
     "id": "pg-163",
@@ -2654,7 +2856,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-hero.webp",
+    "featuredImageAlt": "Support worker and a participant walking together on a path"
   },
   {
     "id": "pg-164",
@@ -2670,7 +2874,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-hero.webp",
+    "featuredImageAlt": "Support worker and a participant walking together on a path"
   },
   {
     "id": "pg-165",
@@ -2686,7 +2892,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-image-1.webp",
+    "featuredImageAlt": "Support worker and a man choosing items together in a supermarket aisle"
   },
   {
     "id": "pg-166",
@@ -2702,7 +2910,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/get-started-photo.webp",
+    "featuredImageAlt": "A support worker smiling at a participant who is holding a cup"
   },
   {
     "id": "pg-167",
@@ -2718,7 +2928,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-brimbank-hero.webp",
+    "featuredImageAlt": "Support worker and participant talking over a meal at home"
   },
   {
     "id": "pg-168",
@@ -2734,7 +2946,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-hero.webp",
+    "featuredImageAlt": "Support worker and participant sharing a meal at a dining table"
   },
   {
     "id": "pg-169",
@@ -2750,7 +2964,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-brimbank-hero.webp",
+    "featuredImageAlt": "Support worker and participant talking over a meal at home"
   },
   {
     "id": "pg-170",
@@ -2766,7 +2982,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/disability-services-hero.webp",
+    "featuredImageAlt": "Support worker and a woman laughing together in a kitchen"
   },
   {
     "id": "pg-171",
@@ -2782,7 +3000,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-support-workers-hero.webp",
+    "featuredImageAlt": "Support worker and a smiling man choosing groceries together"
   },
   {
     "id": "pg-172",
@@ -2798,7 +3018,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-image-1.webp",
+    "featuredImageAlt": "Support worker sharing a meal with a woman at a dining table"
   },
   {
     "id": "pg-173",
@@ -2814,7 +3036,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-image-1.webp",
+    "featuredImageAlt": "Support worker sharing a meal with a woman at a dining table"
   },
   {
     "id": "pg-174",
@@ -2830,7 +3054,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-175",
@@ -2846,7 +3072,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-image-1.webp",
+    "featuredImageAlt": "Support worker and a man choosing items together in a supermarket aisle"
   },
   {
     "id": "pg-176",
@@ -2862,7 +3090,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-image-1.webp",
+    "featuredImageAlt": "Support worker sharing a meal with a woman at a dining table"
   },
   {
     "id": "pg-177",
@@ -2878,7 +3108,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-respite-hero.webp",
+    "featuredImageAlt": "Support worker and a woman sharing a snack at a table"
   },
   {
     "id": "pg-178",
@@ -2894,7 +3126,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-image-2.webp",
+    "featuredImageAlt": "Support worker and a participant walking with a guide dog along a suburban path"
   },
   {
     "id": "pg-179",
@@ -2910,7 +3144,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-image-1.webp",
+    "featuredImageAlt": "Support worker and a man choosing items together in a supermarket aisle"
   },
   {
     "id": "pg-180",
@@ -2926,7 +3162,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/get-started-photo.webp",
+    "featuredImageAlt": "A support worker smiling at a participant who is holding a cup"
   },
   {
     "id": "pg-181",
@@ -2942,7 +3180,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/who-we-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant talking on a couch at home, with a wheelchair beside them"
   },
   {
     "id": "pg-182",
@@ -2958,7 +3198,9 @@
     "createdAt": "2026-12-17T04:28:07.440Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:36:22.204Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/locations-photo.webp",
+    "featuredImageAlt": "Two men at a table under a park shelter with houses behind"
   },
   {
     "id": "pg-183",
@@ -2974,7 +3216,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-support-workers-hero.webp",
+    "featuredImageAlt": "Support worker and a smiling man choosing groceries together"
   },
   {
     "id": "pg-184",
@@ -2990,7 +3234,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-185",
@@ -3006,7 +3252,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-photo.webp",
+    "featuredImageAlt": "A support worker and a woman holding a cup talking on a couch"
   },
   {
     "id": "pg-186",
@@ -3022,7 +3270,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-image-1.webp",
+    "featuredImageAlt": "Support worker sharing a meal with a woman at a dining table"
   },
   {
     "id": "pg-187",
@@ -3038,7 +3288,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/disability-services-hero.webp",
+    "featuredImageAlt": "Support worker and a woman laughing together in a kitchen"
   },
   {
     "id": "pg-188",
@@ -3054,7 +3306,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/who-we-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant talking on a couch at home, with a wheelchair beside them"
   },
   {
     "id": "pg-189",
@@ -3070,7 +3324,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-image-1.webp",
+    "featuredImageAlt": "Support worker and a man choosing items together in a supermarket aisle"
   },
   {
     "id": "pg-190",
@@ -3086,7 +3342,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-image-1.webp",
+    "featuredImageAlt": "Support worker sharing a meal with a woman at a dining table"
   },
   {
     "id": "pg-191",
@@ -3102,7 +3360,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-hero.webp",
+    "featuredImageAlt": "Support worker and a participant walking together on a path"
   },
   {
     "id": "pg-192",
@@ -3118,7 +3378,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/referrals-photo.webp",
+    "featuredImageAlt": "A support worker and a woman holding a cup talking on a couch"
   },
   {
     "id": "pg-193",
@@ -3134,7 +3396,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-hero.webp",
+    "featuredImageAlt": "Support worker and participant sharing a meal at a dining table"
   },
   {
     "id": "pg-194",
@@ -3150,7 +3414,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-respite-hero.webp",
+    "featuredImageAlt": "Support worker and a woman sharing a snack at a table"
   },
   {
     "id": "pg-195",
@@ -3166,7 +3432,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-hero.webp",
+    "featuredImageAlt": "Support worker and a participant walking together on a path"
   },
   {
     "id": "pg-196",
@@ -3182,7 +3450,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/disability-services-hero.webp",
+    "featuredImageAlt": "Support worker and a woman laughing together in a kitchen"
   },
   {
     "id": "pg-197",
@@ -3198,7 +3468,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-participation-community-image-1.webp",
+    "featuredImageAlt": "Support worker and a man choosing items together in a supermarket aisle"
   },
   {
     "id": "pg-198",
@@ -3214,7 +3486,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-sydney-hero.webp",
+    "featuredImageAlt": "Support worker and participant sharing a meal at a dining table"
   },
   {
     "id": "pg-199",
@@ -3230,7 +3504,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-brimbank-hero.webp",
+    "featuredImageAlt": "Support worker and participant talking over a meal at home"
   },
   {
     "id": "pg-200",
@@ -3246,7 +3522,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-support-workers-hero.webp",
+    "featuredImageAlt": "Support worker and a smiling man choosing groceries together"
   },
   {
     "id": "pg-201",
@@ -3262,7 +3540,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-brimbank-hero.webp",
+    "featuredImageAlt": "Support worker and participant talking over a meal at home"
   },
   {
     "id": "pg-202",
@@ -3278,7 +3558,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/who-we-support-hero.webp",
+    "featuredImageAlt": "A support worker and a participant talking on a couch at home, with a wheelchair beside them"
   },
   {
     "id": "pg-203",
@@ -3294,7 +3576,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/get-started-photo.webp",
+    "featuredImageAlt": "A support worker smiling at a participant who is holding a cup"
   },
   {
     "id": "pg-204",
@@ -3310,7 +3594,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-image-2.webp",
+    "featuredImageAlt": "Support worker and a participant walking with a guide dog along a suburban path"
   },
   {
     "id": "pg-205",
@@ -3326,7 +3612,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-image-2.webp",
+    "featuredImageAlt": "Support worker and a participant walking with a guide dog along a suburban path"
   },
   {
     "id": "pg-206",
@@ -3342,7 +3630,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/locations-photo.webp",
+    "featuredImageAlt": "Two men at a table under a park shelter with houses behind"
   },
   {
     "id": "pg-207",
@@ -3358,7 +3648,9 @@
     "createdAt": "2026-12-17T04:59:49.972Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-respite-hero.webp",
+    "featuredImageAlt": "Support worker and a woman sharing a snack at a table"
   },
   {
     "id": "pg-208",
@@ -3374,7 +3666,9 @@
     "createdAt": "2026-12-17T04:59:54.467Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/locations-photo.webp",
+    "featuredImageAlt": "Two men at a table under a park shelter with houses behind"
   },
   {
     "id": "pg-209",
@@ -3390,7 +3684,9 @@
     "createdAt": "2026-12-17T04:59:54.467Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-210",
@@ -3406,7 +3702,9 @@
     "createdAt": "2026-12-17T04:59:54.467Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-melbourne-image-1.webp",
+    "featuredImageAlt": "Support worker and a participant sitting together outdoors in a residential street"
   },
   {
     "id": "pg-211",
@@ -3422,7 +3720,9 @@
     "createdAt": "2026-12-17T04:59:54.467Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/get-started-photo.webp",
+    "featuredImageAlt": "A support worker smiling at a participant who is holding a cup"
   },
   {
     "id": "pg-212",
@@ -3438,7 +3738,9 @@
     "createdAt": "2026-12-17T04:59:54.467Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ahsan-care-provider-hero.webp",
+    "featuredImageAlt": "Support worker and a participant walking together on a path"
   },
   {
     "id": "pg-213",
@@ -3454,6 +3756,8 @@
     "createdAt": "2026-12-17T04:59:54.467Z",
     "createdBy": "alper",
     "updatedAt": "2026-12-17T05:35:18.273Z",
-    "updatedBy": "alper"
+    "updatedBy": "alper",
+    "featuredImage": "/uploads/ndis-provider-image-2.webp",
+    "featuredImageAlt": "Support worker and a participant walking with a guide dog along a suburban path"
   }
 ]
