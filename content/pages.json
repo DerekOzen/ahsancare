@@ -1216,7 +1216,7 @@
   },
   {
     "id": "pg-76",
-    "path": "/ndis-cleaning-2",
+    "path": "/ndis-cleaning",
     "type": "service",
     "title": "NDIS Cleaning Melbourne | Ahsan Care",
     "seoTitle": "NDIS Cleaning Melbourne | Ahsan Care",
@@ -1224,10 +1224,10 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T04:16:19.026Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-17T04:18:17.157Z",
+    "updatedAt": "2026-12-17T04:20:02.333Z",
     "updatedBy": "alper"
   },
   {
