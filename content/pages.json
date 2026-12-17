@@ -3759,5 +3759,21 @@
     "updatedBy": "alper",
     "featuredImage": "/uploads/ndis-provider-image-2.webp",
     "featuredImageAlt": "Support worker and a participant walking with a guide dog along a suburban path"
+  },
+  {
+    "id": "pg-214",
+    "path": "/muslim-ndis-provider",
+    "type": "page",
+    "title": "Muslim NDIS Provider Melbourne, VIC | Ahsan Care",
+    "seoTitle": "Muslim NDIS Provider Melbourne, VIC | Ahsan Care",
+    "seoDescription": "Ahsan Care: Trusted Muslim NDIS provider in Melbourne offering Halal meals and domestic assistance. Call us today!",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-17T07:26:30.154Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-17T07:26:30.154Z",
+    "updatedBy": "alper"
   }
 ]
