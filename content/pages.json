@@ -995,10 +995,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "draft",
     "createdAt": "2026-12-15T07:06:50.219Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T07:08:25.100Z",
+    "updatedAt": "2026-12-17T05:32:10.150Z",
     "updatedBy": "alper",
     "category": "Other",
     "noindex": true
