@@ -1045,10 +1045,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "draft",
     "createdAt": "2026-12-15T07:39:12.209Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T07:40:12.189Z",
+    "updatedAt": "2026-12-17T05:30:15.399Z",
     "updatedBy": "alper"
   },
   {
