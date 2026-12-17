@@ -575,10 +575,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "draft",
     "createdAt": "2026-12-15T06:19:22.832Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-15T06:21:53.857Z",
+    "updatedAt": "2026-12-17T05:30:24.955Z",
     "updatedBy": "alper"
   },
   {
