@@ -1130,5 +1130,53 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-15T07:43:08.182Z",
     "updatedBy": "alper"
+  },
+  {
+    "id": "pg-71",
+    "path": "/ndis-cleaning",
+    "type": "page",
+    "title": "NDIS Cleaning Melbourne | Ahsan Care",
+    "seoTitle": "NDIS Cleaning Melbourne | Ahsan Care",
+    "seoDescription": "NDIS cleaning in Melbourne from a registered provider. What is included, how funding works and how to start. Call Ahsan Care on 0433 650 084.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-3",
+    "status": "draft",
+    "createdAt": "2026-12-17T04:05:09.843Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-17T04:05:09.843Z",
+    "updatedBy": "alper"
+  },
+  {
+    "id": "pg-72",
+    "path": "/ndis-meal-preparation",
+    "type": "page",
+    "title": "NDIS Meal Preparation Melbourne | Ahsan Care",
+    "seoTitle": "NDIS Meal Preparation Melbourne | Ahsan Care",
+    "seoDescription": "NDIS meal preparation in Melbourne: a support worker helps you plan and cook at home. Not a meal delivery service. Call Ahsan Care on 0433 650 084.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-3",
+    "status": "draft",
+    "createdAt": "2026-12-17T04:05:09.843Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-17T04:05:09.843Z",
+    "updatedBy": "alper"
+  },
+  {
+    "id": "pg-73",
+    "path": "/ndis-overnight-support",
+    "type": "page",
+    "title": "NDIS Overnight Support Melbourne | Ahsan Care",
+    "seoTitle": "NDIS Overnight Support Melbourne | Ahsan Care",
+    "seoDescription": "NDIS overnight support in Melbourne, arranged case by case: sleepover or active night. What it covers and how to ask. Call Ahsan Care on 0433 650 084.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-3",
+    "status": "draft",
+    "createdAt": "2026-12-17T04:05:09.843Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-17T04:05:09.843Z",
+    "updatedBy": "alper"
   }
 ]
