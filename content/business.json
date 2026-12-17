@@ -11,5 +11,9 @@
   "areaServed": "Melbourne and Sydney",
   "openingHours": "Mo-Fr 09:00-17:00",
   "logo": "https://ahsancareprovider.com.au/uploads/ahsan-care-logo.webp",
-  "priceRange": "$$"
+  "priceRange": "$$",
+  "streetAddress": "13/22 Makland Dr",
+  "facebook": "https://www.facebook.com/ahsancareprovider/",
+  "instagram": "https://www.instagram.com/ahsancare",
+  "linkedin": "https://www.linkedin.com/company/ahsan-care/"
 }
