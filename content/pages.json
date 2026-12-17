@@ -3770,10 +3770,10 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-17T07:26:30.154Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-17T07:26:30.154Z",
+    "updatedAt": "2026-12-17T07:28:12.702Z",
     "updatedBy": "alper"
   }
 ]
