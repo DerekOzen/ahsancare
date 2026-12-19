@@ -1,0 +1,206 @@
+{
+  "runs": {
+    "pg-1": {
+      "pageId": "pg-1",
+      "path": "/",
+      "keyword": "registered ndis provider melbourne",
+      "createdAt": "2026-12-19T22:15:19.281Z",
+      "by": "derek",
+      "serpTaskId": "12192215-2932-0066-0000-9989a604ba5e",
+      "serpDone": false,
+      "competitors": [],
+      "keywords": [
+        {
+          "keyword": "registered ndis provider melbourne",
+          "volume": 30,
+          "difficulty": 45,
+          "intent": "navigational",
+          "source": "seed"
+        },
+        {
+          "keyword": "ndis provider finder",
+          "volume": 3600,
+          "difficulty": 15,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider register",
+          "volume": 3600,
+          "difficulty": 36,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis providers near me",
+          "volume": 2900,
+          "difficulty": 32,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider number",
+          "volume": 720,
+          "difficulty": 49,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider finder tool",
+          "volume": 390,
+          "difficulty": 45,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "list of registered ndis providers",
+          "volume": 260,
+          "difficulty": 18,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis registered providers list",
+          "volume": 210,
+          "difficulty": 17,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider registration checklist",
+          "volume": 140,
+          "difficulty": 0,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider registration number search",
+          "volume": 140,
+          "difficulty": 46,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider number search",
+          "volume": 90,
+          "difficulty": 46,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "list of unregistered ndis providers",
+          "volume": 90,
+          "difficulty": 11,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider registration number",
+          "volume": 50,
+          "difficulty": 55,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis registered providers list nsw",
+          "volume": 50,
+          "difficulty": 10,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "how do i find my ndis provider number online",
+          "volume": 20,
+          "difficulty": null,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider list excel",
+          "volume": 10,
+          "difficulty": 32,
+          "intent": "navigational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis registered providers list victoria",
+          "volume": null,
+          "difficulty": 37,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider finder australia",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider finder near me",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider finder support coordinator",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider finder nsw",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider finder qld",
+          "volume": null,
+          "difficulty": null,
+          "intent": "commercial",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider registration number example",
+          "volume": null,
+          "difficulty": null,
+          "intent": "transactional",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider number search by name",
+          "volume": null,
+          "difficulty": null,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider number search nsw",
+          "volume": null,
+          "difficulty": null,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "ndis provider number search qld",
+          "volume": null,
+          "difficulty": null,
+          "intent": "informational",
+          "source": "related"
+        },
+        {
+          "keyword": "registered provider finder",
+          "volume": null,
+          "difficulty": null,
+          "intent": "informational",
+          "source": "related"
+        }
+      ],
+      "costUsd": 0.0164
+    }
+  }
+}
