@@ -1,0 +1,100 @@
+{
+  "pg-1": {
+    "pageId": "pg-1",
+    "path": "/",
+    "score": 72,
+    "summary": "The home page is strong on structure, schema and internal linking, but it has an unverified 'Free first chat. No call-out fee' claim, a title that omits the Sydney market, some cannibalisation risk with the /services and /nsw/ndis-provider-sydney pages, and no visible reviews or logo trust stack.",
+    "suggestedTitle": "Registered NDIS Provider Melbourne and Sydney | Ahsan Care",
+    "suggestedMeta": "Registered NDIS provider for Melbourne and Sydney. Personal care, cleaning, transport and community support, matched to your language and culture. Call 0433 650 084.",
+    "schemaRecommendation": "Keep Organization, LocalBusiness (most specific subtype), WebSite, WebPage and BreadcrumbList. Confirm the FAQPage entries match the visible 'Questions People Ask Before Calling Us' section word for word. Do not publish a street address in LocalBusiness unless the client confirms it, and use areaServed for Melbourne and Sydney. Do not add self-serving Review or AggregateRating markup.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The hero says 'Free first chat. No call-out fee.', which is a banned or unverified free-offer claim.",
+        "fix": "Mark it 'to verify with the client' and remove it from the page, meta and schema until the client confirms it in the Fact Register.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page says it has 'an office in Derrimut' and is 'based in Melbourne's west', and the meet-and-greet step mentions meeting in person; the office address may be a street-address claim for a service-area business.",
+        "fix": "Verify with the client whether the Derrimut office is public-facing and whether the address may be shown on the page and in schema.",
+        "rule": "2.11"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'Registered NDIS Provider Melbourne | Ahsan Care' omits Sydney, although the H1 targets both Melbourne and Sydney, so title and H1 disagree.",
+        "fix": "Align the title with the H1, for example 'Registered NDIS Provider Melbourne and Sydney | Ahsan Care', and keep it within 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The home page targets 'registered NDIS provider' plus Melbourne and Sydney, while /services ('NDIS Services in Melbourne and Sydney') and /nsw/ndis-provider-sydney ('NDIS Provider Sydney') share the Sydney term and the provider umbrella.",
+        "fix": "Make the home page the sole owner of the umbrella provider term and keep /nsw/ndis-provider-sydney on Sydney only; give /services a services-list target without 'provider'.",
+        "rule": "M55"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There is no visible verified review block, accreditation logo strip or ABN/registration number in the extracted copy, although a /reviews page exists.",
+        "fix": "Add real, word-for-word reviews and genuine NDIS Commission registration details to the home page, but check the regulator's rules and never fabricate or add self-serving review schema.",
+        "rule": "M51"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The home page has no visible scenario set in the customer's own words (for example 'Is this what's going on? We can fix it') for the problems customers search.",
+        "fix": "Add about six real scenarios, each with a direct 2 to 4 sentence answer linking to the owning money page.",
+        "rule": "M48"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The core entity is defined near the top, but the section intros ('Most of our support happens in two places...') are not direct 40-60 word answers, and the onboarding steps appear duplicated in the body text.",
+        "fix": "Open key sections with a direct 40-60 word answer and remove the duplicated process text.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "Internal links are woven into the body prose (personal care, household tasks, who we support), but the exact-match anchors are partly generic ('Read more about personal care at home', 'See how... are funded') and Gardening links to 'NDIS gardening and home maintenance', which may blur two child pages.",
+        "fix": "Use the exact keyword anchors from the KET, and link gardening and home maintenance to their separate child pages: /ndis-gardening-and-lawn-mowing and /ndis-household-maintenance.",
+        "rule": "M9"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Some H2/H3 headings are generic or label-like ('Watch Our Videos', 'Discuss', 'Welcome', 'Initial Enquiry'), and the onboarding steps appear to be rendered twice.",
+        "fix": "Rewrite them as descriptive, researched headings (for example 'What happens at your meet and greet') and render the process once.",
+        "rule": "M10"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The page carries Organization and LocalBusiness together, and FAQPage must mirror the visible FAQs exactly; the audit cannot confirm this match.",
+        "fix": "Check the FAQPage questions and answers equal the visible FAQ text and that Organization and LocalBusiness are not duplicated or inconsistent.",
+        "rule": "M24"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 150 characters and reads as a service list with a phone number, with no differentiator such as Sydney coverage or language and culture matching.",
+        "fix": "Use the suggested meta to add Sydney and the language and culture matching differentiators.",
+        "rule": "M8"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "Per the checklist, confirm there are no em or en dashes in the copy, headings, alt text or schema; none were visible in the excerpt, but the 'Free first chat. No call-out fee.' line shows the copy has not been checked line by line.",
+        "fix": "Run the dash scan across the full HTML, schema and alt text before relaunch.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-19T21:41:57.102Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  }
+}
