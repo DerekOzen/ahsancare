@@ -38,12 +38,61 @@
       "createdAt": "2026-12-20T05:09:09.697Z",
       "by": "derek",
       "serpTaskId": "dfs-live:mxvdyzf8",
-      "serpDone": false,
+      "serpDone": true,
       "location": {
         "code": 1000567,
         "name": "Melbourne, VIC"
       },
-      "competitors": [],
+      "competitors": [
+        {
+          "url": "https://google.com.au/goto?url=CAESaAHEIkXXfqcwGsYxEfk-bqzLwZqxAUqw5uWdNEgtxb0zawMJp7obXd1aHebk9K8coN8u8BwldBKyHaYTco-TB3H5JKq_pcY8Ynl-MzfDQ7sg0WWyhgmqcIDJVDCEckr5IxHiZSUEmH9p&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+          "domain": "sovereignlivesvictoria.com.au",
+          "title": "Registered NDIS Provider Melbourne | NDIS Service Provider ...",
+          "position": 3
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESZQHEIkXX1Fe30ZhfHmjbMHtZfKQszML062GRFl1eJuyzmdHUeKkDP7VsnzHgqAURZHy6Y1zVhDGBdpE-pHmZs45zWzwSloiLz0M4_Dd-APwReQPWHV5gDY4zm9GonPE40JKTtYZw&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+          "domain": "kuremara.com.au",
+          "title": "Registered NDIS Provider in Melbourne, VIC",
+          "position": 4
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESVwHEIkXX-aSAQDzwy4HJq_qb1r5IhaIr6J6h0BDvL43Y8m7VCAxputs5r_XqStRNnnxU4zsbdkQAat7oRGXwroTiQoMWF-OPZburSlB2ejsipd8KkYxKxw&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+          "domain": "hildacare.com.au",
+          "title": "Hilda Care: NDIS Providers Melbourne | Rated 4.9   on Google",
+          "position": 6
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESdAHEIkXXtRRr0yPhq9LWBQ8WZpGrUM4lEHF3wYcmCN85aZiWMHCEAWJ5E5btOVOvis5bV9W0zm_5GOFVW9TMrQswQEcGxY7228ccOzZfvl687JXDs-5pWQskXgtg8Cf0yYIFkE2TW0oNtwbgRQJhUBrKYcnt&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+          "domain": "careiwish.com.au",
+          "title": "Registered NDIS Provider in Melbourne",
+          "position": 7
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESdAHEIkXX3deaOBxZJIkzlGHqfhDPH8EAc4-I79JZfSCTBk6cqGohaqEkgfzRLx9jeFr-eLtl00m39q2r4L-zlwruGojjJcRTInabO7kTZPPBFeliP-CdvWGrEVHepudEz8--8J4NdTvWEKzUH6UFyv5mInmQ&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+          "domain": "supportnetwork.com.au",
+          "title": "NDIS Provider Melbourne",
+          "position": 8
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESkgEBxCJF12uYKP1_NbKfRJtlC4aZxuG_Rb44Goetqy8eaZxViyDEWB8mHWMkO9uwQcmUqvdrlT0kwpSVLWzVgXQgqsLQg9A7M2yr8E007o8joI42Gq_QJTW5OSiTUXB16kqTceMemf5DgvYlQapCe3-aBNz1w-k87i6aZPN80jUlFTgBGqxrIBJlyIjWFbIyrpMNKg&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+          "domain": "mcarthurcommunitycare.com.au",
+          "title": "NDIS Registered Service Provider Melbourne & Victoria",
+          "position": 9
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESgwEBxCJF1yyCAlfUhhiaUw8duaXh7_PU9ELaKiPLiKd6KKeNOqPzrfQja997SyzssodLq1HA13aKwUWF2uNIGCJnLg3TkDYHqJYyqpZWP_TK_uud65c8qIi6K24H6vUpcIjAjLYxUJ5kS1XDwF0ohzBzfZguARaKhGbBIThuUt9mhH9pnA&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+          "domain": "caringhearts.com.au",
+          "title": "Registered NDIS Provider Melbourne | SIL & 24/7 Complex Care",
+          "position": 10
+        },
+        {
+          "url": "https://google.com.au/goto?url=CAESeQHEIkXXVBq98wSR7p461V_YoBBR1JsDxZd-1kOQlfOp8y5NGawe51WeaDuq4uc2t2ksa7ky-ZiriBTMWfXIzL83dHN8kbDDwFjn-MdTG_Pt-sraQlE5t_JLyHu-2Sx3GvpojJz-5fF2K_I0j2Ceioa7wOsFb6WW3XA&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+          "domain": "equalaccesscare.com.au",
+          "title": "NDIS Provider Melbourne | Equal Access Care (4-L3B1CJR)",
+          "position": 11
+        }
+      ],
       "keywords": [
         {
           "keyword": "registered ndis provider melbourne",
@@ -235,13 +284,173 @@
           "source": "related"
         }
       ],
-      "costUsd": 0.0152,
+      "costUsd": 0.0212,
       "engine": "both",
       "market": "au",
       "seTaskId": "249572014",
-      "seDone": false,
+      "seDone": true,
       "seCityUsed": true,
-      "seCredits": 10
+      "seCredits": 10,
+      "liveCalls": 1,
+      "serp": {
+        "at": "2026-12-20T05:09:20.175Z",
+        "rows": [
+          {
+            "position": 1,
+            "url": "https://google.com.au/goto?url=CAESlgEBxCJF12BUh3OndkZr8Glu6PGBK0muhD3DkTHfsG-Wsh4cYfzHWOEtVTfL1SLggP6FVojKQZKaEcJr9QfBf80DWJ5fk2X0P-PVDIVIYTB59503-bCpkSUNLoOeElLetTOiAGOv30tWJE2mwUZCWTB5cvyw5joOTZ8V8gzc5hS1pY6JV_gom0Zrh8j_baeJx5ZU78G3xZU&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "ndis.gov.au",
+            "title": "Provider finder",
+            "kind": "directory"
+          },
+          {
+            "position": 2,
+            "url": "https://google.com.au/goto?url=CAESjgEBxCJF1-Zm1HFgAWqUzOWe5HI2ky83V3UZIoOpjHYhJU5fhK0pjF1KpVx2ZLe5h9QEEy-8P__FOxFng1JK7PGYxDoi5XixN3WLdw5HcDB7Iea_zsKOmoEYrdOSXryPxyO_clnCHuvbl-GENgXHLdqIeiHK0YS87qOz39XDby80Z2Xeq6Fb_wRI5c62jrR7&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "ndiscommission.gov.au",
+            "title": "Find a registered provider",
+            "kind": "directory"
+          },
+          {
+            "position": 3,
+            "url": "https://google.com.au/goto?url=CAESaAHEIkXXfqcwGsYxEfk-bqzLwZqxAUqw5uWdNEgtxb0zawMJp7obXd1aHebk9K8coN8u8BwldBKyHaYTco-TB3H5JKq_pcY8Ynl-MzfDQ7sg0WWyhgmqcIDJVDCEckr5IxHiZSUEmH9p&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "sovereignlivesvictoria.com.au",
+            "title": "Registered NDIS Provider Melbourne | NDIS Service Provider ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 4,
+            "url": "https://google.com.au/goto?url=CAESZQHEIkXX1Fe30ZhfHmjbMHtZfKQszML062GRFl1eJuyzmdHUeKkDP7VsnzHgqAURZHy6Y1zVhDGBdpE-pHmZs45zWzwSloiLz0M4_Dd-APwReQPWHV5gDY4zm9GonPE40JKTtYZw&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "kuremara.com.au",
+            "title": "Registered NDIS Provider in Melbourne, VIC",
+            "kind": "competitor"
+          },
+          {
+            "position": 5,
+            "url": "https://google.com.au/goto?url=CAEShgEBxCJF16JuTd3wnpgrYIdqF2N_2TzE4_E646pFIxwHRKxBO5SXZRZAq9gyM62Mxydzrr3BZBK8_5_LvFJRTV7xxbMCn7X79aoyl0S9d0CKIzpHFRdmKYDG6N6wPlADuqvTv_rZFwR4YMb08FanGCCPxAuLYPuZzhUS6nQpHwa7GhvJjwcklA&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "ndis.gov.au",
+            "title": "Finding providers",
+            "kind": "directory"
+          },
+          {
+            "position": 6,
+            "url": "https://google.com.au/goto?url=CAESVwHEIkXX-aSAQDzwy4HJq_qb1r5IhaIr6J6h0BDvL43Y8m7VCAxputs5r_XqStRNnnxU4zsbdkQAat7oRGXwroTiQoMWF-OPZburSlB2ejsipd8KkYxKxw&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "hildacare.com.au",
+            "title": "Hilda Care: NDIS Providers Melbourne | Rated 4.9   on Google",
+            "kind": "competitor"
+          },
+          {
+            "position": 7,
+            "url": "https://google.com.au/goto?url=CAESdAHEIkXXtRRr0yPhq9LWBQ8WZpGrUM4lEHF3wYcmCN85aZiWMHCEAWJ5E5btOVOvis5bV9W0zm_5GOFVW9TMrQswQEcGxY7228ccOzZfvl687JXDs-5pWQskXgtg8Cf0yYIFkE2TW0oNtwbgRQJhUBrKYcnt&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "careiwish.com.au",
+            "title": "Registered NDIS Provider in Melbourne",
+            "kind": "competitor"
+          },
+          {
+            "position": 8,
+            "url": "https://google.com.au/goto?url=CAESdAHEIkXX3deaOBxZJIkzlGHqfhDPH8EAc4-I79JZfSCTBk6cqGohaqEkgfzRLx9jeFr-eLtl00m39q2r4L-zlwruGojjJcRTInabO7kTZPPBFeliP-CdvWGrEVHepudEz8--8J4NdTvWEKzUH6UFyv5mInmQ&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "supportnetwork.com.au",
+            "title": "NDIS Provider Melbourne",
+            "kind": "competitor"
+          },
+          {
+            "position": 9,
+            "url": "https://google.com.au/goto?url=CAESkgEBxCJF12uYKP1_NbKfRJtlC4aZxuG_Rb44Goetqy8eaZxViyDEWB8mHWMkO9uwQcmUqvdrlT0kwpSVLWzVgXQgqsLQg9A7M2yr8E007o8joI42Gq_QJTW5OSiTUXB16kqTceMemf5DgvYlQapCe3-aBNz1w-k87i6aZPN80jUlFTgBGqxrIBJlyIjWFbIyrpMNKg&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "mcarthurcommunitycare.com.au",
+            "title": "NDIS Registered Service Provider Melbourne & Victoria",
+            "kind": "competitor"
+          },
+          {
+            "position": 10,
+            "url": "https://google.com.au/goto?url=CAESgwEBxCJF1yyCAlfUhhiaUw8duaXh7_PU9ELaKiPLiKd6KKeNOqPzrfQja997SyzssodLq1HA13aKwUWF2uNIGCJnLg3TkDYHqJYyqpZWP_TK_uud65c8qIi6K24H6vUpcIjAjLYxUJ5kS1XDwF0ohzBzfZguARaKhGbBIThuUt9mhH9pnA&gsessionid=HzRQRjmqJqSfr3UERFE3rOQkTJxrTUKVG3p42i7k3JT7PgT2ssGvog",
+            "domain": "caringhearts.com.au",
+            "title": "Registered NDIS Provider Melbourne | SIL & 24/7 Complex Care",
+            "kind": "competitor"
+          },
+          {
+            "position": 11,
+            "url": "https://google.com.au/goto?url=CAESeQHEIkXXVBq98wSR7p461V_YoBBR1JsDxZd-1kOQlfOp8y5NGawe51WeaDuq4uc2t2ksa7ky-ZiriBTMWfXIzL83dHN8kbDDwFjn-MdTG_Pt-sraQlE5t_JLyHu-2Sx3GvpojJz-5fF2K_I0j2Ceioa7wOsFb6WW3XA&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "equalaccesscare.com.au",
+            "title": "NDIS Provider Melbourne | Equal Access Care (4-L3B1CJR)",
+            "kind": "competitor"
+          },
+          {
+            "position": 12,
+            "url": "https://google.com.au/goto?url=CAESdwHEIkXXMrgXcfhLyN5ZtERomHqxDCZQ4l1OB9wXXR9idn3lTbueZeNUTfYeAlh2NdZhf8Nw2WX8-m7vksK8kEGPQL_bUMHUSw9bB82hSO7IY-ZYIynQ0xiXsDIoaZzQbBTwEfF-T-vCivHNi_clRhrANMQkkBlt&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "enableu.com.au",
+            "title": "Local NDIS Provider Melbourne | Disability Services",
+            "kind": "competitor"
+          },
+          {
+            "position": 13,
+            "url": "https://google.com.au/goto?url=CAESdgHEIkXXx1XaQYtk2f7EPOVAsYoF34PbjJv0qSqlhI0FcLUdx1atT69mLSkwFy5VSkO-1Sz7zWrpn6fN04n5yRmCDSFXK2HGhYXGb-wAXD5h4POa2k2xkgnyh49yddZza4CznvBS3jVzUt8AHTlds2h33HXvvDw&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "safelane.com.au",
+            "title": "Top NDIS Providers in Melbourne | Trusted NDIS Services",
+            "kind": "competitor"
+          },
+          {
+            "position": 14,
+            "url": "https://google.com.au/goto?url=CAESWgHEIkXXc-ZZP7LD71Qy5oYebf08V1XdBPPKxt0tJ1KV8ws6ApxjOCJuRgifXVvBbK3njCImFWqmER5olXMRpdVBhro4F-6aMpYXcTFPmgi7GpvcNf3udzCSGQ&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "waficare.com.au",
+            "title": "Wafi Care | Registered NDIS Provider Melbourne",
+            "kind": "competitor"
+          },
+          {
+            "position": 15,
+            "url": "https://google.com.au/goto?url=CAESZQHEIkXXJ7FkctLq9-udbewZq6JhFjzLUC8GoUC5_AaOrWN40hpPJV51AzvnRMMrniInDzzyEIwNyn8YAesfUoaLSB9q40tzbLzY-IkUV-BIx6OOCHxkRXH2IezzmURElmFDDvIU&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "absolutecarehealth.com.au",
+            "title": "Registered NDIS Provider Melbourne",
+            "kind": "competitor"
+          },
+          {
+            "position": 16,
+            "url": "https://google.com.au/goto?url=CAESjQEBxCJF12_WBynsKKGQjy8wQTs3XSAK35tU19oD_uu-fqB59Bhj2PtluyqSoFSVcEWbvLj5eEPmsqS3vpBJRPoezQSnrBT66556pYxAanOtOqp8hoej4rI3nkGNwYatHSQb2k6CgA1vSOAXmdFid_9wlLvnmfc07jel0O7oFRGcjopgPVxauNFA-7ypSQA&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "aruma.com.au",
+            "title": "NDIS Support & Disability Services across Melbourne - Aruma",
+            "kind": "competitor"
+          },
+          {
+            "position": 17,
+            "url": "https://google.com.au/goto?url=CAEScgHEIkXXowrI60-dsVWOpUSfCMm0QdnMTmY_rD-W2dOjXDV2libBMFBvRLmeTSjO2KZEsepLSdob65Wbjc_MtYc1L1n2p41_bHTgD_kdnG9MCOPWyVpQfMoZ8lmSVzVXSDpYqEc2IDuhXATg6Ui2ABqAMA&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "helpalliance.com.au",
+            "title": "NDIS Providers in Melbourne: Find One That Can Start",
+            "kind": "competitor"
+          },
+          {
+            "position": 18,
+            "url": "https://google.com.au/goto?url=CAESaQHEIkXXvtFGHe3Hh5dkevShIg-5CJ0k71qp6h3VV0BiMZuVOSmoRP6jP-TKaLn2ijoX6gaeYLTI4U4q-hnNPDQDDIjfgDmO--wW8a3cwIjY0Ecjn8ashEJA4nAxwG8paJeG3LAA8W3dKg&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "abilityassist.com.au",
+            "title": "NDIS Service Providers Melbourne",
+            "kind": "competitor"
+          },
+          {
+            "position": 19,
+            "url": "https://google.com.au/goto?url=CAEShAEBxCJF1zWQB89xJeeWTxkFV5Zb8j7k5TR3SW1dWoTRzoxPal_Pl9DHGDlKPd4OCKQrL3FT02XUqzIGji_CK8KoESiGfnyuBZSxwUT35C-RZpEKNrNfrlRDiUNhuNLBbLY2KYR5jQNt2X8sbWqe_qJavvh6nN5wVHvss979a-N4Pi4vuT8&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "holisticfutures.com.au",
+            "title": "Top 10 NDIS-Registered Providers in Melbourne and ...",
+            "kind": "competitor"
+          },
+          {
+            "position": 20,
+            "url": "https://google.com.au/goto?url=CAESXAHEIkXX6gq-Vs6HeNpzN6i9Q64cUbTvtGrVPljiBuqzHpM0OhmeBO5WXV484_zog_DRJdW9x3j_XfuqYgLgQes6kr1Hwxgt1T26MTEtEtafdK6Cpd-b6INKpP3G&gsessionid=ENfpZJLHbWsOYvI-y-N7OyP5XEv2f4s0K379Ngb6k-aFbFsKb-A4eQ",
+            "domain": "abilityallcare.com.au",
+            "title": "Registered NDIS Service Providers | NDIS Support Services ...",
+            "kind": "competitor"
+          }
+        ],
+        "ownPosition": null,
+        "itemTypes": [
+          "organic",
+          "local_pack",
+          "ai_overview",
+          "people_also_ask"
+        ]
+      },
+      "compare": {
+        "engine": "seranking",
+        "at": "2026-12-20T05:13:12.542Z",
+        "rows": [],
+        "ownPosition": null,
+        "note": "SE Ranking took longer than 4 minutes — skipped for this run."
+      }
     }
   }
 }
