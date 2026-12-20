@@ -2,6 +2,13 @@
   "pages": {
     "pg-1": [
       {
+        "kind": "rewrite",
+        "by": "derek",
+        "label": "Rewrite approved: 6 sections rewritten, 2 added, new SEO title and meta, new schema",
+        "detail": "The H1 and layout stay the same. The rewrite removes the unverified free offer, aligns the title with the Melbourne and Sydney H1, leads key sections with direct answers, and answers the high-volume register and provider finder questions using the provider number already on the page. Two sections are added for common situations (changing providers, coming home from hospital) and for quality and sa",
+        "at": "2026-12-20T05:35:01.215Z"
+      },
+      {
         "kind": "research",
         "by": "derek",
         "at": "2026-12-20T05:14:45.619Z",
