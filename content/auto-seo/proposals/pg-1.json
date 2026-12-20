@@ -51,7 +51,28 @@
       "afterIndex": 0,
       "label": "Common situations we help with",
       "instructions": "Use H2 'Is This Where You Are Right Now?' with H3 scenarios: 'My Current Provider Is Not Working Out' and 'Coming Home From Hospital'. Each scenario gets a 2-4 sentence answer-first reply covering consistent rosters, culture-matched workers, personal care, household tasks and transport to follow-up appointments, then a next step pointing to the existing enquiry or call options. Make no promises about response times or worker numbers.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds a scenario section that meets two common provider-selection situations answer-first and routes each straight to the existing enquiry drawer and click-to-call, without promising response times or worker numbers.",
+      "changes": [
+        "New section with H2 'Is This Where You Are Right Now?' built from existing .s, .wrap, .narrow, .answer, .grid2 belongs and .belong patterns",
+        "H3 'My Current Provider Is Not Working Out' with an answer-first reply covering consistent rosters, culture-matched workers, personal care, household tasks and transport, plus a next step",
+        "H3 'Coming Home From Hospital' with an answer-first reply covering routines, culture-matched workers, personal care, household tasks and transport to follow-up appointments, plus a next step",
+        "Reused the existing enquiry label (for=\"qd\") and the tel:0433 650 084 link unchanged",
+        "No new internal links added, because none are listed for this section in the KET"
+      ],
+      "checks": [
+        "Confirm with the client that switching participants and hospital discharge clients can be supported in both Melbourne and Sydney, given the page elsewhere says rosters are strongest in Melbourne's west",
+        "Confirm the section's placement and background (plain .s) suits its neighbours. Switch to .s alt or .s tint if it sits next to another plain section",
+        "Confirm that repeating the enquiry and call buttons in both cards is acceptable, or keep one set only",
+        "If the KET lists links out for this section, such as the how-to-change-ndis-providers guide or the referrals page, add them verbatim before publishing"
+      ],
+      "html": "<section class=\"s\" id=\"situations\"><div class=\"wrap\">\n<div class=\"narrow\"><div>\n<h2>Is This Where You Are Right Now?</h2>\n<p class=\"answer\">Two turning points often lead people to look for a new NDIS provider in Melbourne or Sydney: support that is not working out, or coming home from hospital. In both cases, what helps most is a consistent roster and support workers matched to your language and culture wherever we can. Practical help with personal care, household tasks and transport to appointments matters too.</p>\n</div></div>\n<div class=\"grid2 belongs\">\n<div class=\"belong\"><h3>My Current Provider Is Not Working Out</h3><p>You can change providers and keep your NDIS plan, so you do not have to put up with a new face every week or shifts that fall through. We aim to build a consistent roster with workers matched to your language and culture wherever we can. We can cover personal care, household tasks and transport to appointments. Line up your new support before you give notice, so there is no gap in care.</p><p><b>Next step:</b> send an enquiry or call during office hours and tell us what has not been working for you.</p><p><label class=\"btn btn-p\" for=\"qd\">Send an Enquiry</label> <a class=\"btn btn-o\" href=\"tel:0433 650 084\">Call 0433 650 084</a></p></div>\n<div class=\"belong\"><h3>Coming Home From Hospital</h3><p>Coming home from hospital is easier when help with personal care and household tasks is planned before you leave the ward. We help rebuild daily routines with consistent workers, matched to your language and culture wherever we can. Support workers can also take you to follow-up appointments and stay with you while you are there. Hospital social workers can refer you to us with your consent.</p><p><b>Next step:</b> tell us your expected discharge date when you enquire or call, so we can plan support around it.</p><p><label class=\"btn btn-p\" for=\"qd\">Send an Enquiry</label> <a class=\"btn btn-o\" href=\"tel:0433 650 084\">Call 0433 650 084</a></p></div>\n</div>\n</div></section>",
+      "issues": [
+        {
+          "level": "check",
+          "text": "Adds links: tel:0433 650 084, tel:0433 650 084."
+        }
+      ]
     },
     {
       "afterIndex": 0,
@@ -83,12 +104,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 26397,
-    "output": 23409,
-    "cacheRead": 0,
+    "input": 46426,
+    "output": 25621,
+    "cacheRead": 14536,
     "cacheWrite": 50042,
-    "calls": 2,
-    "usd": 0.824
+    "calls": 3,
+    "usd": 0.9513
   },
   "schema": {
     "status": "pending",
