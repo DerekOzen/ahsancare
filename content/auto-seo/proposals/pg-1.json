@@ -168,7 +168,24 @@
       "exEnd": 15703,
       "label": "How We Keep Support Safe and Consistent",
       "instructions": "Add an H2 section using the existing section and .wrap classes. Lead with a 40-60 word answer: as a registered provider we are audited against the NDIS Practice Standards and follow the NDIS Code of Conduct. Explain that small consistent rosters are the aim and that support documents such as behaviour support plans are reviewed at the meet and greet. Do not state screening checks or insurance until confirmed. No links, no dashes.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds an answer-first section explaining what NDIS registration means for safety and consistency, using only the example section's classes and confirmed facts.",
+      "changes": [
+        "New H2 section built from the example's section, wrap, answer paragraph and grid2 belongs/belong card pattern",
+        "40 to 60 word answer-first lead on NDIS Practice Standards audits and the NDIS Code of Conduct",
+        "Card on small, consistent rosters framed as an aim",
+        "Card on reviewing support documents, including behaviour support plans, at the meet and greet",
+        "Video column from the example left out so the same video is not placed twice on the page",
+        "No links, no dashes, no screening check or insurance claims"
+      ],
+      "checks": [
+        "Confirm Ahsan Care holds a meet and greet before support starts and reviews support documents, including behaviour support plans, at it",
+        "Confirm Ahsan Care supports participants with behaviour support plans in place",
+        "Screening checks (such as NDIS Worker Screening) and insurance were deliberately left out until the client confirms them",
+        "Section uses class \"s\" without \"tint\"; confirm this alternation suits the page after the tinted example section"
+      ],
+      "html": "<section class=\"s\"><div class=\"wrap\">\n<h2><span class=\"nw\">How We Keep Support</span> <span class=\"nw\">Safe and Consistent</span></h2>\n<p class=\"answer\">As a registered NDIS provider, Ahsan Care is audited against the NDIS Practice Standards and follows the NDIS Code of Conduct. Our supports are measured against national standards rather than our own promises, and everyone who works with you is expected to act with respect, honesty and care for your rights and choices.</p>\n<p>For participants and families across Melbourne and Sydney, safe support also means knowing who is coming through the door and making sure they understand your needs before the first shift begins.</p>\n<div class=\"grid2 belongs\"><div class=\"belong\"><h3>Small, Consistent Rosters</h3><p>We aim to keep your roster small and consistent, so you see familiar faces rather than a new worker every week. A steady team gets to know your routines, your preferences and the way you like things done, which makes daily living and community access easier and builds trust over time.</p></div><div class=\"belong\"><h3>Support Documents Reviewed at the Meet and Greet</h3><p>Before support starts, we review your support documents with you at the meet and greet, including any behaviour support plan you have in place. This gives you and your family the chance to talk through what matters most, ask questions and make sure the plan is understood from day one.</p></div></div>\n</div></section>",
+      "issues": []
     },
     {
       "afterIndex": 0,
@@ -204,12 +221,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 18235,
-    "output": 20289,
-    "cacheRead": 74650,
+    "input": 19540,
+    "output": 21709,
+    "cacheRead": 89580,
     "cacheWrite": 50436,
-    "calls": 7,
-    "usd": 0.7458
+    "calls": 8,
+    "usd": 0.7824
   },
   "schema": {
     "status": "pending",
