@@ -78,7 +78,24 @@
       "afterIndex": 0,
       "label": "Which support do I need table",
       "instructions": "Add an H2 question heading 'Which NDIS Support Do I Need?' over a real <table> with <thead>/<tbody> and columns Situation, Support That Helps, Where It Happens. Use rows for personal care, household tasks and cleaning, community participation, transport, and gardening and home maintenance. Include no prices or timeframes. Keep the table inside the existing content container, add horizontal scroll on mobile, and add no new links.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds the planned home-page decision table so visitors can match their situation to the right support, using the page's existing section, wrap and table patterns with mobile scrolling and no new links.",
+      "changes": [
+        "New section built from the existing .s / .wrap / .tbl pattern",
+        "H2 question heading 'Which NDIS Support Do I Need?' with an answer-first lead paragraph",
+        "Semantic table with caption, thead and tbody, columns Situation, Support That Helps, Where It Happens, and data-th labels for mobile",
+        "Five rows: personal care, household tasks and cleaning, community participation, transport, gardening and home maintenance",
+        "Inline overflow-x:auto on the table wrapper for horizontal scroll on mobile",
+        "No prices, timeframes or links added; plan-funding note reuses existing page wording"
+      ],
+      "checks": [
+        "The page already has a table captioned 'Which NDIS support do I need?' inside the 'Disability Support That Starts With What You Need' details block; confirm whether that one should be removed or recaptioned to avoid two tables answering the same question",
+        "Confirm gardening and home maintenance is a support Ahsan Care is registered to deliver, as it is not among the registration groups listed in the existing table",
+        "Confirm same-gender workers for personal care can be offered across both Melbourne and Sydney",
+        "Confirm transport workers can stay with participants during appointments in all areas served"
+      ],
+      "html": "<section class=\"s\"><div class=\"wrap\"><h2>Which NDIS Support Do I Need?</h2><p class=\"answer\">The right NDIS support depends on the part of your day where you want a hand. Match your situation in the table below to the support that helps and where it happens, then bring your plan to the first conversation so we can confirm what it funds.</p><p>Most participants use more than one support. Someone who needs help showering in the morning may also want a worker for the weekly shop or a ride to therapy, so treat each row as a starting point, not a box to choose.</p><div class=\"tbl\" style=\"overflow-x:auto;-webkit-overflow-scrolling:touch\"><table role=\"table\"><caption>Which NDIS support do I need?</caption><thead role=\"rowgroup\"><tr role=\"row\"><th scope=\"col\" role=\"columnheader\">Situation</th><th scope=\"col\" role=\"columnheader\">Support That Helps</th><th scope=\"col\" role=\"columnheader\">Where It Happens</th></tr></thead><tbody role=\"rowgroup\"><tr role=\"row\"><td role=\"cell\" data-th=\"Situation\">Showering, dressing, toileting or grooming is hard to manage alone, or moving around the house feels unsafe</td><td role=\"cell\" data-th=\"Support That Helps\">Personal care, delivered with dignity and at the pace you set, with a same-gender worker where you ask for one</td><td role=\"cell\" data-th=\"Where It Happens\">In your home</td></tr><tr role=\"row\"><td role=\"cell\" data-th=\"Situation\">Cleaning, laundry and changing linen are falling behind, or the kitchen and bathroom are becoming hard to keep safe</td><td role=\"cell\" data-th=\"Support That Helps\">Household tasks and cleaning on a regular roster</td><td role=\"cell\" data-th=\"Where It Happens\">In your home</td></tr><tr role=\"row\"><td role=\"cell\" data-th=\"Situation\">You want to get out of the house more, see family, shop, join a class or go to the gym</td><td role=\"cell\" data-th=\"Support That Helps\">Community participation with a support worker alongside you</td><td role=\"cell\" data-th=\"Where It Happens\">Out in your local community</td></tr><tr role=\"row\"><td role=\"cell\" data-th=\"Situation\">Getting to medical, therapy or community appointments is difficult on your own</td><td role=\"cell\" data-th=\"Support That Helps\">Transport, with a worker who can stay with you while you are there</td><td role=\"cell\" data-th=\"Where It Happens\">On the way to and at your appointments</td></tr><tr role=\"row\"><td role=\"cell\" data-th=\"Situation\">The lawn, gutters or small repairs are getting on top of you and the home is becoming less safe</td><td role=\"cell\" data-th=\"Support That Helps\">Gardening and home maintenance</td><td role=\"cell\" data-th=\"Where It Happens\">Around your yard and the outside of your home</td></tr></tbody></table></div><p class=\"small\">Your NDIS plan sets which supports are funded. If you are not sure what your plan covers, bring it to the first conversation and we will go through it with you.</p></div></section>",
+      "issues": []
     }
   ],
   "checks": [
@@ -104,12 +121,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 46426,
-    "output": 25621,
-    "cacheRead": 14536,
+    "input": 66445,
+    "output": 27745,
+    "cacheRead": 29072,
     "cacheWrite": 50042,
-    "calls": 3,
-    "usd": 0.9513
+    "calls": 4,
+    "usd": 1.0768
   },
   "schema": {
     "status": "pending",
