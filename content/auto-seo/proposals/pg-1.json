@@ -238,15 +238,160 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 20682,
-    "output": 23281,
+    "input": 25084,
+    "output": 24731,
     "cacheRead": 104510,
     "cacheWrite": 50436,
-    "calls": 9,
-    "usd": 0.8214
+    "calls": 10,
+    "usd": 0.868
   },
   "schema": {
-    "status": "pending",
-    "oldTypes": []
+    "status": "done",
+    "oldTypes": [],
+    "items": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://ahsancareprovider.com.au/#organization",
+        "name": "Ahsan Care Provider",
+        "legalName": "Ahsan Care",
+        "url": "https://ahsancareprovider.com.au/",
+        "logo": "https://ahsancareprovider.com.au/uploads/ahsan-care-logo.webp",
+        "email": "info@ahsancareprovider.com.au",
+        "telephone": "0433 650 084",
+        "sameAs": [
+          "https://www.facebook.com/ahsancareprovider/",
+          "https://www.instagram.com/ahsancare",
+          "https://www.linkedin.com/company/ahsan-care/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://ahsancareprovider.com.au/#localbusiness",
+        "name": "Ahsan Care Provider",
+        "legalName": "Ahsan Care",
+        "description": "Registered NDIS provider in Melbourne and Sydney. Personal care, household tasks, transport and outings with language-matched workers.",
+        "url": "https://ahsancareprovider.com.au/",
+        "logo": "https://ahsancareprovider.com.au/uploads/ahsan-care-logo.webp",
+        "telephone": "0433 650 084",
+        "email": "info@ahsancareprovider.com.au",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "13/22 Makland Dr",
+          "addressLocality": "Derrimut",
+          "addressRegion": "VIC",
+          "postalCode": "3026",
+          "addressCountry": "AU"
+        },
+        "openingHours": "Mo-Fr 09:00-17:00",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Melbourne"
+          },
+          {
+            "@type": "City",
+            "name": "Sydney"
+          }
+        ],
+        "parentOrganization": {
+          "@id": "https://ahsancareprovider.com.au/#organization"
+        },
+        "sameAs": [
+          "https://www.facebook.com/ahsancareprovider/",
+          "https://www.instagram.com/ahsancare",
+          "https://www.linkedin.com/company/ahsan-care/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://ahsancareprovider.com.au/#service",
+        "name": "NDIS Disability Support Services",
+        "serviceType": "NDIS Disability Support Services",
+        "description": "Registered NDIS disability support in Melbourne and Sydney for personal care, household tasks, community participation, transport, and gardening and home maintenance, with support workers matched to your language and culture.",
+        "url": "https://ahsancareprovider.com.au/",
+        "provider": {
+          "@id": "https://ahsancareprovider.com.au/#localbusiness"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Melbourne"
+          },
+          {
+            "@type": "City",
+            "name": "Sydney"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "NDIS Disability Support Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Personal Care",
+                "description": "Hands-on help with showering, dressing, toileting, grooming and moving safely around the house."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Household Tasks and Cleaning",
+                "description": "Regular cleaning, laundry, changing linen and keeping the kitchen and bathroom safe to use."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Community Participation",
+                "description": "A worker comes with you to go shopping, visit family, join a class, go to the gym or simply get out of the house."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Transport",
+                "description": "Transport to medical, therapy and community appointments, with a support worker who can stay with you while you are there."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Gardening and Home Maintenance",
+                "description": "Mowing lawns, clearing gutters and small repairs, so your home stays safe."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://ahsancareprovider.com.au/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://ahsancareprovider.com.au/"
+          }
+        ]
+      }
+    ],
+    "types": [
+      "Organization",
+      "LocalBusiness",
+      "Service",
+      "BreadcrumbList"
+    ]
   }
 }
