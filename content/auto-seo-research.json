@@ -1,4 +1,35 @@
 {
+  "settings": {
+    "locations": [
+      {
+        "code": 1000567,
+        "name": "Melbourne, VIC"
+      },
+      {
+        "code": 1000286,
+        "name": "Sydney, NSW"
+      }
+    ],
+    "location": {
+      "code": 1000567,
+      "name": "Melbourne, VIC"
+    },
+    "business": "Ahsan Care Provider",
+    "services": [
+      "NDIS Disability Support Services"
+    ],
+    "source": "Auto-SEO settings",
+    "confirmedAt": "2026-12-20T04:39:08.202Z",
+    "confirmedBy": "derek",
+    "keywordLocation": true,
+    "market": "au",
+    "service": "NDIS",
+    "competitors": [],
+    "exclude": [],
+    "notes": "Services not offered: Anything which is not related to NDIS service. Licence: Registered NDIS Provider. Years in business: 10. Audience: Individuals with disabilities who require support to manage daily living activities, access the community, and achieve their goals.. Write in Australian English.",
+    "updatedAt": "2026-12-20T04:39:08.202Z",
+    "updatedBy": "derek"
+  },
   "runs": {
     "pg-1": {
       "pageId": "pg-1",
