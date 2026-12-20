@@ -707,7 +707,405 @@
           ],
           "tables": 0
         }
-      ]
+      ],
+      "report": {
+        "summary": "The home page already targets the keyword in its title and H1. It beats every ranking competitor on FAQs (12) and on matching common needs to NDIS support names in a table, and sits mid-pack on length (2,181 words against a 2,509 competitor average). It carries no schema, while all 4 competitors do, and it shows no reviews, rating or years of experience. It also never tells people how to check its registration on the Commission's register or the NDIS provider finder, the two biggest searches in this set (3,600 each).",
+        "scoreNow": 65,
+        "scoreBreakdown": [
+          {
+            "area": "Topics and services covered",
+            "points": 19,
+            "max": 25,
+            "reason": "The page covers 5 core supports, who we support, onboarding, referrals and areas, but lacks the eligibility explainer (1 competitor), the changing providers and coming home from hospital scenarios (1 competitor) and a quality and safety section (2 competitors)."
+          },
+          {
+            "area": "Keywords used",
+            "points": 14,
+            "max": 20,
+            "reason": "The primary keyword is in the title and in a close variant H1, and 'NDIS registered providers' and 'NDIS service providers' appear in copy, but none of the high volume register or finder terms (3,600 each) appear."
+          },
+          {
+            "area": "Questions answered (FAQs)",
+            "points": 9,
+            "max": 10,
+            "reason": "The page has 12 FAQs against 0 to 8 on competitor pages, though none explains how to verify registration, which Hilda Care answers."
+          },
+          {
+            "area": "Depth and length",
+            "points": 7,
+            "max": 10,
+            "reason": "At 2,181 words the page beats 2 competitors (1,042 and 1,878) but trails Hilda Care (3,255) and Support Network (3,861)."
+          },
+          {
+            "area": "Structure (headings, tables, comparison)",
+            "points": 12,
+            "max": 15,
+            "reason": "There are 22 headings, a 5-step process and 1 needs-to-support table, against Hilda Care's 2 tables, and the onboarding steps are duplicated in the text."
+          },
+          {
+            "area": "Structured data (schema)",
+            "points": 0,
+            "max": 10,
+            "reason": "The page has no schema, while all 4 competitors carry 5 to 12 types, including Organization, LocalBusiness, MedicalBusiness and FAQPage."
+          },
+          {
+            "area": "Trust signals (licences, reviews, experience)",
+            "points": 4,
+            "max": 10,
+            "reason": "Registration with the NDIS Quality and Safeguards Commission and the Derrimut office are shown. There are no reviews, rating or years in business, while 3 competitors show ratings or named reviews."
+          }
+        ],
+        "have": [
+          {
+            "topic": "Registered provider status",
+            "evidence": "H3: Registered With the NDIS Quality and Safeguards Commission"
+          },
+          {
+            "topic": "Personal care",
+            "evidence": "H3: Personal Care"
+          },
+          {
+            "topic": "Household tasks and cleaning",
+            "evidence": "H3: Household Tasks and Cleaning"
+          },
+          {
+            "topic": "Community participation and transport",
+            "evidence": "H3: Community Participation; H3: Transport"
+          },
+          {
+            "topic": "Gardening and home maintenance",
+            "evidence": "H3: Gardening and Home Maintenance"
+          },
+          {
+            "topic": "Language and culture-matched workers",
+            "evidence": "H3: Language and Culture-Matched Support Workers"
+          },
+          {
+            "topic": "Who we support and disability types",
+            "evidence": "H2: Who We Support"
+          },
+          {
+            "topic": "Onboarding process",
+            "evidence": "H2: How to Get Started With Ahsan Care (5 steps)"
+          },
+          {
+            "topic": "Needs to NDIS support name table",
+            "evidence": "Which NDIS support do I need? table under H2: Disability Support That Starts With What You Need"
+          },
+          {
+            "topic": "Referrals and service areas",
+            "evidence": "H2: Making a Referral for a Patient or Client; H2: Areas We Support"
+          }
+        ],
+        "missing": [
+          {
+            "topic": "Schema markup (Organization or LocalBusiness with areaServed, Service, FAQPage, BreadcrumbList)",
+            "why": "All 4 ranking competitors carry schema and the page has none.",
+            "keywords": [
+              "registered ndis provider melbourne"
+            ],
+            "volume": 30,
+            "intent": "navigational",
+            "competitorsHaving": 4,
+            "priority": "high"
+          },
+          {
+            "topic": "How to check our registration on the Commission register and the NDIS provider finder",
+            "why": "These are the two highest volume terms in the set (3,600 each). Hilda Care answers 'How can I check registration'.",
+            "keywords": [
+              "ndis provider register",
+              "ndis provider finder",
+              "registered provider finder"
+            ],
+            "volume": 3600,
+            "intent": "navigational",
+            "competitorsHaving": 1,
+            "priority": "high"
+          },
+          {
+            "topic": "Reviews, rating and years of experience",
+            "why": "Kuremara, Hilda Care and Support Network show Google ratings or named reviews. The client has 10 years in business, but this is not on the page.",
+            "keywords": [],
+            "volume": null,
+            "intent": "commercial",
+            "competitorsHaving": 3,
+            "priority": "high"
+          },
+          {
+            "topic": "Local coverage for near me searches across Melbourne and Sydney",
+            "why": "'ndis providers near me' has 2,900 commercial searches. Hilda Care has a dedicated areas section, and the page does not describe its Sydney coverage.",
+            "keywords": [
+              "ndis providers near me",
+              "ndis provider finder near me"
+            ],
+            "volume": 2900,
+            "intent": "local",
+            "competitorsHaving": 2,
+            "priority": "high"
+          },
+          {
+            "topic": "Changing providers scenario",
+            "why": "Kuremara leads with 'My current provider isn't working', a commercial provider selection scenario.",
+            "keywords": [],
+            "volume": null,
+            "intent": "commercial",
+            "competitorsHaving": 1,
+            "priority": "medium"
+          },
+          {
+            "topic": "Coming home from hospital scenario",
+            "why": "Kuremara gives this its own section. Our page mentions it only as one bullet.",
+            "keywords": [],
+            "volume": null,
+            "intent": "commercial",
+            "competitorsHaving": 1,
+            "priority": "medium"
+          },
+          {
+            "topic": "Quality, safety and worker screening",
+            "why": "Hilda Care answers 'How do you ensure quality', and Support Network has safety and insurance sections.",
+            "keywords": [],
+            "volume": null,
+            "intent": "commercial",
+            "competitorsHaving": 2,
+            "priority": "medium"
+          },
+          {
+            "topic": "Short NDIS and eligibility summary linking to a guide",
+            "why": "One competitor has 'What is the NDIS?' and 'Who is eligible' sections. Keep this brief on the money page and link to the guide.",
+            "keywords": [],
+            "volume": null,
+            "intent": "informational",
+            "competitorsHaving": 1,
+            "priority": "low"
+          },
+          {
+            "topic": "Registered vs unregistered provider guide (blog)",
+            "why": "Informational list searches (260, 210 and 90) belong in the resources section and should link back to this page.",
+            "keywords": [
+              "list of registered ndis providers",
+              "ndis registered providers list",
+              "list of unregistered ndis providers"
+            ],
+            "volume": 260,
+            "intent": "informational",
+            "competitorsHaving": 0,
+            "priority": "low"
+          },
+          {
+            "topic": "Provider registration number",
+            "why": "'ndis provider number' has 720 searches. Showing our number would need the client to supply it.",
+            "keywords": [
+              "ndis provider number",
+              "ndis provider registration number"
+            ],
+            "volume": 720,
+            "intent": "informational",
+            "competitorsHaving": 0,
+            "priority": "low"
+          }
+        ],
+        "keywordsToTarget": [
+          {
+            "keyword": "registered ndis provider melbourne",
+            "volume": 30,
+            "intent": "navigational",
+            "inPage": true,
+            "where": "Title, H1 and opening paragraph"
+          },
+          {
+            "keyword": "ndis providers near me",
+            "volume": 2900,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "Areas We Support section, served by area coverage and not written as near me"
+          },
+          {
+            "keyword": "ndis provider register",
+            "volume": 3600,
+            "intent": "navigational",
+            "inPage": false,
+            "where": "Registration H3 and FAQ on checking registration"
+          },
+          {
+            "keyword": "ndis provider finder",
+            "volume": 3600,
+            "intent": "navigational",
+            "inPage": false,
+            "where": "FAQ on checking registration"
+          },
+          {
+            "keyword": "registered provider finder",
+            "volume": null,
+            "intent": "informational",
+            "inPage": false,
+            "where": "FAQ on checking registration"
+          },
+          {
+            "keyword": "ndis provider finder near me",
+            "volume": null,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "Areas We Support, served by area coverage"
+          },
+          {
+            "keyword": "ndis provider finder support coordinator",
+            "volume": null,
+            "intent": "commercial",
+            "inPage": false,
+            "where": "Making a Referral section"
+          },
+          {
+            "keyword": "ndis provider number",
+            "volume": 720,
+            "intent": "informational",
+            "inPage": false,
+            "where": "Registration H3, once the client supplies the number"
+          },
+          {
+            "keyword": "ndis provider registration number",
+            "volume": 50,
+            "intent": "informational",
+            "inPage": false,
+            "where": "Registration H3, once the client supplies the number"
+          },
+          {
+            "keyword": "list of registered ndis providers",
+            "volume": 260,
+            "intent": "informational",
+            "inPage": false,
+            "where": "Blog guide linking to this page"
+          },
+          {
+            "keyword": "ndis registered providers list",
+            "volume": 210,
+            "intent": "informational",
+            "inPage": false,
+            "where": "Blog guide linking to this page"
+          },
+          {
+            "keyword": "list of unregistered ndis providers",
+            "volume": 90,
+            "intent": "informational",
+            "inPage": false,
+            "where": "Blog guide on registered vs unregistered providers"
+          },
+          {
+            "keyword": "ndis registered providers list victoria",
+            "volume": null,
+            "intent": "informational",
+            "inPage": false,
+            "where": "Blog guide"
+          },
+          {
+            "keyword": "ndis registered providers list nsw",
+            "volume": 50,
+            "intent": "informational",
+            "inPage": false,
+            "where": "Blog guide, Sydney section"
+          }
+        ],
+        "recommended": {
+          "title": "Registered NDIS Provider Melbourne | Ahsan Care Provider",
+          "meta": "Ahsan Care Provider is a registered NDIS provider in Melbourne and Sydney. Personal care, household tasks, transport and community support. Call 0433 650 084.",
+          "h1": "Registered NDIS Provider in Melbourne and Sydney"
+        },
+        "contentPlan": [
+          {
+            "action": "add",
+            "section": "Schema graph",
+            "what": "Add Organization or LocalBusiness schema with areaServed for Melbourne and Sydney, plus Service schema for each support, BreadcrumbList, and FAQPage mirroring the 12 visible FAQs word for word. Do not invent any properties."
+          },
+          {
+            "action": "improve",
+            "section": "Registered With the NDIS Quality and Safeguards Commission",
+            "what": "Lead with a direct answer on how to check our registration on the Commission's NDIS provider register and the NDIS provider finder. Add the registration number once the client supplies it."
+          },
+          {
+            "action": "add",
+            "section": "Ten Years Supporting NDIS Participants",
+            "what": "State the 10 years in business supplied by the client, and add real Google reviews only once the Business Profile is connected."
+          },
+          {
+            "action": "add",
+            "section": "Is Your Current Provider Not Working Out?",
+            "what": "Write a scenario block on changing providers: small consistent rosters, culture-matched workers and a phone that is answered during office hours, then the next step to enquire."
+          },
+          {
+            "action": "add",
+            "section": "Support When You Come Home From Hospital",
+            "what": "Expand the hospital bullet into a scenario on rebuilding routines with personal care, household tasks and transport to follow-up appointments."
+          },
+          {
+            "action": "improve",
+            "section": "Areas We Support",
+            "what": "Finish the cut-off sentence on confirming coverage, describe Sydney coverage as the page supplies it, and link to any location hubs with their KET anchors."
+          },
+          {
+            "action": "add",
+            "section": "How We Keep Support Safe and Consistent",
+            "what": "Explain the NDIS Practice Standards audit, the Code of Conduct and the review of behaviour support plans and medication documents at meet and greet. Mark screening checks and insurance details as client inputs."
+          },
+          {
+            "action": "improve",
+            "section": "How to Get Started With Ahsan Care",
+            "what": "Remove the duplicated step text and the stray percentage figures so the 5 steps render once as a clean ordered list."
+          },
+          {
+            "action": "add",
+            "section": "New to the NDIS?",
+            "what": "Add a two-sentence summary of who the scheme supports, linking to the NDIS guides page, so DIY and eligibility detail stays in the resources section."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is Ahsan Care a registered NDIS provider?",
+            "a": "Yes. Ahsan Care is registered with the NDIS Quality and Safeguards Commission. Registered providers are audited against the NDIS Practice Standards and must follow the NDIS Code of Conduct. Our registration groups are listed on the Commission's public register, so you can check them yourself before you call us."
+          },
+          {
+            "q": "Can I use Ahsan Care if my NDIS plan is NDIA-managed?",
+            "a": "Yes. Registered NDIS providers are the only providers NDIA-managed participants can use, and Ahsan Care is registered. Participants with plan-managed or self-managed plans can use our services too. If you are not sure how your plan is managed, bring it to the first conversation and we will go through it."
+          },
+          {
+            "q": "Which parts of Melbourne do you cover?",
+            "a": "Our office is in Derrimut, so our rosters are strongest across the western suburbs, including Sunshine, St Albans, Deer Park, Caroline Springs and Point Cook. We take enquiries from right across Greater Melbourne and also support participants in Sydney. We confirm worker coverage for your suburb before support starts."
+          },
+          {
+            "q": "Can I have a support worker who speaks my language?",
+            "a": "Yes, wherever we can. We match support workers to your language and culture, and offer same-gender workers for personal care when you ask for it. The name Ahsan comes from the Arabic word for excellence, and cultural respect is at the centre of how we work."
+          },
+          {
+            "q": "How do I start with Ahsan Care?",
+            "a": "Send an enquiry or call 0433 650 084 for a free first chat. We discuss your support needs and funding, meet you in person and give you a quote. Once funding is approved, you sign the Service Agreement and we plan your roster together."
+          },
+          {
+            "q": "How do I refer a patient or client to Ahsan Care?",
+            "a": "GPs, allied health practitioners, support coordinators and hospital social workers can refer participants. With the participant's consent, send their contact details, the supports needed and any risks through our referral page or call 0433 650 084. We contact the participant directly and keep you informed."
+          }
+        ],
+        "competitorNotes": [
+          {
+            "domain": "First ranking result (domain not provided)",
+            "note": "It explains what the NDIS is and who is eligible, and lists 11 registration group services by name."
+          },
+          {
+            "domain": "Kuremara (domain not provided)",
+            "note": "It opens with three situation scenarios (new to the NDIS, changing providers, coming home from hospital) and shows a 4.8 star Google rating and years of expertise."
+          },
+          {
+            "domain": "Hilda Care (domain not provided)",
+            "note": "It carries FAQPage, LocalBusiness and OfferCatalog schema, has 2 tables and an areas section, and answers how to check its NDIS registration."
+          },
+          {
+            "domain": "Support Network (domain not provided)",
+            "note": "It is the deepest page at 3,861 words, with 8 named customer reviews and dedicated safety and insurance sections."
+          }
+        ]
+      },
+      "aiUsd": 0.3215,
+      "reportAt": "2026-12-20T05:14:45.619Z",
+      "model": "claude-opus-5-5",
+      "brainVersion": "v4.29"
     }
   }
 }
