@@ -63,7 +63,27 @@
       "label": "Why Families Choose Ahsan Care",
       "instructions": "Open with a 40-60 word answer on why families choose Ahsan Care, and add that the business has 10 years supporting participants. Replace the 'disability support near me' sentence with plain wording about a local registered provider with a Derrimut office. Under the Registration H3, explain how to check us on the NDIS provider register and the NDIS provider finder using provider number 4-L7JCZ6S. Keep the existing H3s.",
       "before": "<section class=\"s tint\"><div class=\"wrap\">\n<div class=\"grid2\"><div>\n<h2><span class=\"nw\">Why Families Choose</span> <span class=\"nw\">Ahsan Care</span></h2>\n<p class=\"answer\">Families tell us they want two things: workers who turn up and treat their loved one with respect, and a provider they can actually reach. We aim to keep rosters small and consistent, match workers carefully and answer the phone during office hours.</p>\n<p>If you have been searching for disability support near me and found only call centres, a local registered NDIS provider with an office in Derrimut can make the difference.</p>\n\n\n</div><div class=\"vid\"><iframe title=\"Video from Ahsan Care\" src=\"https://www.youtube-nocookie.com/embed/PRDnIh1IUuE\" loading=\"lazy\" allow=\"accelerometer; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen=\"\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe></div></div>\n<div class=\"grid2 belongs\"><div class=\"belong\"><h3>Language and Culture-Matched Support Workers</h3><p>The name Ahsan comes from the Arabic word for excellence, and cultural respect is at the centre of how we work. We match support workers to your language and culture wherever we can, and offer same-gender workers for personal care where you ask for it.</p></div><div class=\"belong\"><h3>Registered With the NDIS Quality and Safeguards Commission</h3><p>Not all NDIS support providers are registered. NDIS registered providers are audited against the NDIS Practice Standards and must follow the NDIS Code of Conduct, and registered NDIS providers are the only providers NDIA-managed participants can use. Ahsan Care is registered, and our registration groups are listed on the Commission's public register.</p></div></div>\n</div></section>",
-      "status": "pending"
+      "status": "done",
+      "why": "The section now opens with a direct 53-word answer that includes the 10 years of support. It replaces the keyword-stuffed sentence with plain local wording and shows families how to verify the registration themselves.",
+      "changes": [
+        "Rewrote the answer paragraph as a 53-word answer-first opener that includes 10 years supporting NDIS participants and office hours from the client details",
+        "Replaced the 'disability support near me' sentence with plain wording about a local registered NDIS provider with a Derrimut office serving Melbourne and Sydney",
+        "Added instructions under the Registration H3 for checking Ahsan Care on the NDIS Provider Register and the NDIS provider finder with provider number 4-L7JCZ6S",
+        "Kept both H3s, the video embed, all classes and the structure unchanged"
+      ],
+      "checks": [
+        "Confirm provider number 4-L7JCZ6S is correct and matches the entry on the NDIS Quality and Safeguards Commission register. It came from the planner, not the client facts.",
+        "Confirm the 10 years in business means 10 years supporting NDIS participants specifically, not 10 years trading in general.",
+        "Confirm the business currently appears in the NDIS provider finder as well as the Commission's register.",
+        "Confirm office hours of Monday to Friday, 9am to 5pm, are current."
+      ],
+      "after": "<section class=\"s tint\"><div class=\"wrap\">\n<div class=\"grid2\"><div>\n<h2><span class=\"nw\">Why Families Choose</span> <span class=\"nw\">Ahsan Care</span></h2>\n<p class=\"answer\">Families choose Ahsan Care for support workers who turn up and treat their loved one with respect, and for a provider they can actually reach. For 10 years we have supported NDIS participants, keeping rosters small and consistent, matching workers carefully and answering the phone during office hours, Monday to Friday, 9am to 5pm.</p>\n<p>Ahsan Care is a local registered NDIS provider with an office in Derrimut, supporting participants across Melbourne and Sydney. You deal with a small team that knows your plan and your family, not a call centre.</p>\n\n\n</div><div class=\"vid\"><iframe title=\"Video from Ahsan Care\" src=\"https://www.youtube-nocookie.com/embed/PRDnIh1IUuE\" loading=\"lazy\" allow=\"accelerometer; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen=\"\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe></div></div>\n<div class=\"grid2 belongs\"><div class=\"belong\"><h3>Language and Culture-Matched Support Workers</h3><p>The name Ahsan comes from the Arabic word for excellence, and cultural respect is at the centre of how we work. We match support workers to your language and culture wherever we can, and offer same-gender workers for personal care where you ask for it.</p></div><div class=\"belong\"><h3>Registered With the NDIS Quality and Safeguards Commission</h3><p>Not all NDIS support providers are registered. NDIS registered providers are audited against the NDIS Practice Standards and must follow the NDIS Code of Conduct, and registered NDIS providers are the only providers NDIA-managed participants can use. Ahsan Care is registered, and our registration groups are listed on the Commission's public register. To check us yourself, search the NDIS Provider Register on the NDIS Quality and Safeguards Commission website, or the provider finder on the NDIS website, using our provider number 4-L7JCZ6S.</p></div></div>\n</div></section>",
+      "issues": [
+        {
+          "level": "check",
+          "text": "New figures or claims to verify: 10 years."
+        }
+      ]
     },
     {
       "index": 0,
@@ -138,12 +158,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 12147,
-    "output": 8382,
-    "cacheRead": 14930,
+    "input": 13449,
+    "output": 10553,
+    "cacheRead": 29860,
     "cacheWrite": 50436,
-    "calls": 3,
-    "usd": 0.4714
+    "calls": 4,
+    "usd": 0.523
   },
   "schema": {
     "status": "pending",
