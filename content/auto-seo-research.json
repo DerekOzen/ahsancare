@@ -35,10 +35,14 @@
       "pageId": "pg-1",
       "path": "/",
       "keyword": "registered ndis provider melbourne",
-      "createdAt": "2026-12-19T22:15:19.281Z",
+      "createdAt": "2026-12-20T04:39:23.357Z",
       "by": "derek",
-      "serpTaskId": "12192215-2932-0066-0000-9989a604ba5e",
-      "serpDone": true,
+      "serpTaskId": "dfs-live:mxvcwp3x",
+      "serpDone": false,
+      "location": {
+        "code": 1000567,
+        "name": "Melbourne, VIC"
+      },
       "competitors": [],
       "keywords": [
         {
@@ -231,7 +235,15 @@
           "source": "related"
         }
       ],
-      "costUsd": 0.0164
+      "costUsd": 0.0152,
+      "engine": "both",
+      "market": "au",
+      "language": "en",
+      "device": "desktop",
+      "seTaskId": "249571996",
+      "seDone": false,
+      "seCityUsed": true,
+      "seCredits": 10
     }
   }
 }
