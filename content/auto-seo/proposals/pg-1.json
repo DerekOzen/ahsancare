@@ -117,7 +117,20 @@
       "label": "Areas We Support",
       "instructions": "Open with a direct answer: Ahsan Care supports participants across Greater Melbourne, with the strongest rosters in the western suburbs already listed, and also supports participants in Sydney. Replace the 'NDIS provider near me' sentence with coverage wording that does not say 'near me'. Keep the existing links, anchors, office block, hours, phone and email exactly as they are. Add no new suburbs.",
       "before": "<section class=\"s alt\"><div class=\"wrap grid2\">\n<div><h2>Areas We Support</h2>\n<p class=\"answer\">Our office is in Derrimut, so our rosters are strongest across the western suburbs, including Sunshine, St Albans, Deer Park, Caroline Springs and Point Cook, and we take enquiries from right across Greater Melbourne. We confirm worker coverage for your suburb before support begins.</p>\n<p>Searching for an NDIS provider near me usually means one thing: a worker who can reach you reliably. See our coverage of <a class=\"ilink\" href=\"/\">NDIS providers in Melbourne</a>, or browse all the <a class=\"ilink\" href=\"/locations/\">areas we support</a>.</p></div>\n<div class=\"card\"><p class=\"h3like\"><b>Our Office</b></p><p>Derrimut VIC 3026<br>Monday to Friday, 9am to 5pm<br><a href=\"tel:0433 650 084\">0433 650 084</a><br><a href=\"mailto:info@ahsancareprovider.com.au\">info@ahsancareprovider.com.au</a></p></div>\n</div></section>",
-      "status": "pending"
+      "status": "done",
+      "why": "The section now opens with a direct coverage answer covering Greater Melbourne, the western suburbs rosters and Sydney, and the 'near me' sentence has been replaced with plain coverage wording.",
+      "changes": [
+        "Rewrote the answer paragraph to lead with support across Greater Melbourne and Sydney, keeping the same five western suburbs",
+        "Replaced the 'NDIS provider near me' sentence with reliability-focused coverage wording",
+        "Kept both ilink anchors, their targets, the office block, hours, phone and email unchanged"
+      ],
+      "checks": [
+        "Confirm Ahsan Care currently has workers rostered in Sydney and is taking Sydney participants, as the client facts list Sydney as an area served",
+        "Confirm the 'confirm worker coverage before support begins' process also applies to Sydney enquiries",
+        "Check whether a Sydney page exists in the KET; if so, any link to it must be approved in the KET before it is added here"
+      ],
+      "after": "<section class=\"s alt\"><div class=\"wrap grid2\">\n<div><h2>Areas We Support</h2>\n<p class=\"answer\">Ahsan Care supports NDIS participants across Greater Melbourne, and we also support participants in Sydney. Our office is in Derrimut, so our rosters are strongest across the western suburbs, including Sunshine, St Albans, Deer Park, Caroline Springs and Point Cook. We confirm worker coverage for your suburb before support begins.</p>\n<p>Good coverage comes down to one thing: a support worker who can reach you reliably, on the days and at the times you need. See our coverage of <a class=\"ilink\" href=\"/\">NDIS providers in Melbourne</a>, or browse all the <a class=\"ilink\" href=\"/locations/\">areas we support</a>.</p></div>\n<div class=\"card\"><p class=\"h3like\"><b>Our Office</b></p><p>Derrimut VIC 3026<br>Monday to Friday, 9am to 5pm<br><a href=\"tel:0433 650 084\">0433 650 084</a><br><a href=\"mailto:info@ahsancareprovider.com.au\">info@ahsancareprovider.com.au</a></p></div>\n</div></section>",
+      "issues": []
     },
     {
       "index": 0,
@@ -174,12 +187,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 14757,
-    "output": 12162,
-    "cacheRead": 44790,
+    "input": 15797,
+    "output": 13272,
+    "cacheRead": 59720,
     "cacheWrite": 50436,
-    "calls": 5,
-    "usd": 0.5634
+    "calls": 6,
+    "usd": 0.5927
   },
   "schema": {
     "status": "pending",
