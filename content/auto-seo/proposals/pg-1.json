@@ -195,7 +195,24 @@
       "exEnd": 17033,
       "label": "Situations We Often Help With",
       "instructions": "Add an H2 'Is This Where You Are Right Now?' with two H3 scenarios in existing markup. 'Your Current Provider Is Not Working Out': consistent rosters, culture-matched workers and a phone answered in office hours, then enquire. 'Coming Home From Hospital': personal care, household tasks and transport to follow-up appointments, then call 0433 650 084. Answer first, no new links, no invented outcomes.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds the planner's two answer-first scenario blocks as a sibling section copying the example's grid2 structure and classes, with no new links or invented outcomes.",
+      "changes": [
+        "New section with H2 'Is This Where You Are Right Now?' using the example's section.s > .wrap.grid2 markup",
+        "H3 'Your Current Provider Is Not Working Out' with answer paragraph, ticks list and enquiry prompt",
+        "H3 'Coming Home From Hospital' with answer paragraph, ticks list and call prompt to 0433 650 084 (plain text, no new link)",
+        "New image slot /uploads/ndis-provider-situations.webp instead of reusing the example's photo (one photograph, one placement)"
+      ],
+      "checks": [
+        "Supply a real photo or placeholder file for /uploads/ndis-provider-situations.webp (1200x800)",
+        "Confirm Ahsan Care offers transport to follow-up appointments and household tasks such as cleaning, laundry and meals",
+        "Confirm consistent rosters and culture or language matching are offered as stated",
+        "Confirm office phone hours are Monday to Friday, 9am to 5pm",
+        "Decide whether the phone number should be a click-to-call link and the 'enquiry' line should link to the contact form (not added, as no new links were authorised)",
+        "Confirm the section id 'situations' does not clash with another id on the page"
+      ],
+      "html": "<section class=\"s\" id=\"situations\"><div class=\"wrap grid2\">\n<div><img class=\"fig\" src=\"/uploads/ndis-provider-situations.webp\" alt=\"Support worker helping an NDIS participant at home in Melbourne\" width=\"1200\" height=\"800\" loading=\"lazy\"></div>\n<div><h2>Is This Where You Are Right Now?</h2>\n<p class=\"answer\">Most people contact us at a turning point: their current support is not working, or they are coming home from hospital and need help straight away. If either sounds familiar, here is how we can help NDIS participants and families across Melbourne and Sydney.</p>\n<h3>Your Current Provider Is Not Working Out</h3>\n<p class=\"answer\">If workers keep changing, shifts go unfilled or nobody picks up the phone, you can change providers. We focus on consistent rosters, workers matched to your language and culture, and a phone answered during office hours, Monday to Friday, 9am to 5pm.</p>\n<ul class=\"ticks\"><li>Consistent rosters, so you see familiar faces</li><li>Workers who share your language or culture where possible</li><li>A phone answered in office hours when you need to talk to someone</li></ul>\n<p>Send us an enquiry and tell us what has not been working. We will talk through what a good week looks like for you before anything changes.</p>\n<h3>Coming Home From Hospital</h3>\n<p class=\"answer\">Leaving hospital often means routines need rebuilding at home. We can provide personal care, help with household tasks and transport to your follow-up appointments, so the first weeks back are more manageable for you and your family.</p>\n<ul class=\"ticks\"><li>Personal care while you get back on your feet</li><li>Household tasks such as cleaning, laundry and meals</li><li>Transport to follow-up appointments</li></ul>\n<p>If a discharge date is coming up, call us on 0433 650 084 and we will talk through the support you need.</p>\n</div></div></section>",
+      "issues": []
     }
   ],
   "checks": [
@@ -221,12 +238,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 19540,
-    "output": 21709,
-    "cacheRead": 89580,
+    "input": 20682,
+    "output": 23281,
+    "cacheRead": 104510,
     "cacheWrite": 50436,
-    "calls": 8,
-    "usd": 0.7824
+    "calls": 9,
+    "usd": 0.8214
   },
   "schema": {
     "status": "pending",
