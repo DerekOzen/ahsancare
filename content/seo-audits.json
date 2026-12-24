@@ -107,5 +107,392 @@
       }
     ],
     "lastAppliedAt": "2026-12-20T05:35:05.157Z"
+  },
+  "pg-3": {
+    "pageId": "pg-3",
+    "path": "/about",
+    "score": 74,
+    "summary": "A well-structured, page-specific About page with sound headings, a visible FAQ and appropriate schema, held back by a registration-group count that contradicts itself, an unverified ABN, thin team and experience evidence, and a location FAQ that likely overlaps the contact page.",
+    "suggestedMeta": "Meet Ahsan Care: our NDIS registration groups, our Derrimut team, culturally matched support workers, how we work with families and how we handle complaints.",
+    "schemaRecommendation": "Use AboutPage instead of generic WebPage, with mainEntity pointing to the single Organization or LocalBusiness @id. That entity should carry name, legalName, telephone, email, url, logo, the confirmed Derrimut address, openingHours Mo-Fr 09:00-17:00, areaServed Melbourne and Sydney, and sameAs to the confirmed Facebook, Instagram and LinkedIn profiles. Add taxID (ABN) only once it is verified. Keep BreadcrumbList (Home > About). Regenerate FAQPage from the three visible FAQs verbatim, after the registration-group count is corrected so schema and copy agree.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The registration section lists six registration groups, but the FAQ answer says the register shows 'our seven registration groups', so the page contradicts itself on a regulated fact.",
+        "fix": "Confirm the exact registration groups with the client against the NDIS Commission register, then make the list and the FAQ count match.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The ABN 20 659 382 019 appears twice but is not in the confirmed client facts.",
+        "fix": "Verify the ABN with the client and record it in the Client Fact Register, or remove it until confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Several process claims are not in the confirmed facts: a written service agreement and support plan for every participant, a check-in after the first week, and all workers holding NDIS Worker Screening clearances.",
+        "fix": "Confirm each claim with the client and keep only the ones they verify, with the client's own wording.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The 'Our Team' section names no people, roles or credentials, and the page never states the confirmed 10 years in business.",
+        "fix": "Add the confirmed 10 years of operation, and add named key staff (for example the director or team leaders) with roles and qualifications once the client supplies them.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "There are no real reviews or testimonials, and no visible certificate or registration evidence beyond a description of the register.",
+        "fix": "Add verbatim Google Business Profile reviews if the client approves them, plus a link to the provider register listing, after checking that NDIS advertising rules permit testimonials.",
+        "rule": "M16"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The FAQ 'Where is Ahsan Care based?' gives the office address and opening hours, which /contact (owns 'contact ahsan care') most likely answers as the primary location.",
+        "fix": "Shorten that answer to a brief summary and link to /contact for the full address and hours, so the question has one home.",
+        "rule": "M32"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The meta description promises content for referrers, but the body never addresses referrers and does not link to /referrals or /get-started.",
+        "fix": "Add a short sentence in 'How We Work With Participants and Families' for support coordinators and referrers, linking with the KET anchor 'make an NDIS referral' to /referrals.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "'Our Story' is generic values copy with no specific information such as founding year, growth or languages spoken by staff.",
+        "fix": "Rewrite it around verified specifics such as when the business started, the languages the team covers and the communities it supports, answer-first.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The registration groups are given as a run-on sentence, which is a missed chance for a scannable data table.",
+        "fix": "Present the verified registration groups as a semantic table (group, what it covers, related service page) under a question heading such as 'What is Ahsan Care registered to deliver?'.",
+        "rule": "M14"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The page uses generic WebPage rather than AboutPage, and it is unclear whether the Organization node carries the confirmed sameAs profiles, address and hours.",
+        "fix": "Switch to AboutPage with mainEntity referencing the Organization @id, and populate the confirmed sameAs, address, telephone and openingHours.",
+        "rule": "M1"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The anchor 'Melbourne coverage' is vague and its target is unclear, so it may point to the home page, which owns 'registered ndis provider melbourne'.",
+        "fix": "Confirm the target matches the KET, and use the KET's exact anchor for that destination rather than a generic phrase.",
+        "rule": "M9"
+      }
+    ],
+    "auditedAt": "2026-12-24T05:07:41.163Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "about ahsan care",
+      "from": "title"
+    }
+  },
+  "pg-4": {
+    "pageId": "pg-4",
+    "path": "/contact",
+    "score": 80,
+    "summary": "A clear, honest contact page with confirmed details, answer-first copy and useful FAQs; the main gaps are a Melbourne-only service phrase in the title, a short meta, entity schema that does not yet use ContactPage and LocalBusiness with the confirmed address and hours, and some cross-links that need exact anchors.",
+    "suggestedTitle": "Contact Ahsan Care | Phone, Email and Office Hours",
+    "suggestedMeta": "Contact Ahsan Care on 0433 650 084, by email or our enquiry form. Office hours Monday to Friday, 9am to 5pm, our Derrimut office, interpreter help and feedback.",
+    "schemaRecommendation": "Mark the page as ContactPage, not a generic WebPage. Define the business as the most specific truthful LocalBusiness type, defined once by @id. Use only confirmed facts: name, telephone, email, the Derrimut address, openingHours Mo-Fr 09:00-17:00, areaServed Melbourne and Sydney, logo, and sameAs to the Facebook, Instagram and LinkedIn profiles. Add a ContactPoint for enquiries, keep BreadcrumbList (Home, Contact), and regenerate FAQPage verbatim from the three visible Contact Questions. Do not add a Service node that duplicates the money pages' Service schema.",
+    "findings": [
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title ends in 'NDIS Support in Melbourne', a generic service and location phrase that is not this page's keyword and leans towards the money and home pages, while the page itself says it services Melbourne and Sydney.",
+        "fix": "Keep the title on contact intent, for example 'Contact Ahsan Care | Phone, Email and Office Hours', with no service or city head term.",
+        "rule": "M7"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The schema uses Organization and WebPage, so the confirmed Derrimut address, phone and Mo-Fr 09:00-17:00 hours are not expressed as a LocalBusiness entity with ContactPage and ContactPoint.",
+        "fix": "Switch to ContactPage plus a specific LocalBusiness type with the confirmed address, telephone, email, openingHours, areaServed and sameAs, all defined once by @id.",
+        "rule": "M1"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The FAQPage schema must match the three visible Contact Questions word for word, and this cannot be confirmed from the page.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered questions and answers (office hours, visiting the Derrimut office, interpreter) and re-check it whenever the copy changes.",
+        "rule": "M24"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The prose mentions making a referral directly, but it is unclear whether this links to /referrals with that page's own anchor.",
+        "fix": "Link the sentence to /referrals using the exact anchor 'make an NDIS referral', inside the sentence, if the KET lists it.",
+        "rule": "M9"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 140 characters, below the 150 to 160 target, and omits the phone number and office location that searchers for this page want.",
+        "fix": "Extend it to about 155 characters, adding the phone number, office hours and the Derrimut office, as in the suggested meta.",
+        "rule": "M7"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The anchors 'see the areas we cover' and 'Find out more about Ahsan Care and how we work' are loose paraphrases rather than the KET's verbatim anchors for /locations and /about.",
+        "fix": "Replace them with the KET's exact anchors in the same sentences, for example 'areas we support' to /locations and 'about Ahsan Care' to /about, and confirm they are visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The enquiry flow and 'What Happens Next' steps may overlap the onboarding steps that /get-started owns for 'get started with ndis support'.",
+        "fix": "Keep the steps to a three-line summary and link to /get-started with its own anchor, rather than expanding them into a full process section here.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The complaints and feedback section summarises a process that the complaints and feedback page owns.",
+        "fix": "Keep it as a short summary with the in-prose link to the complaints page, as now, and do not add more process detail here.",
+        "rule": "M32"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The page shows no visible trust line confirming Ahsan Care is a Registered NDIS Provider with 10 years in business, although both are confirmed facts.",
+        "fix": "Add one sentence near the contact details stating registered NDIS provider status and 10 years of experience, and add the registration number only once the client supplies it.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The statement that support shifts can run outside office hours implies after-hours capability.",
+        "fix": "Keep it limited to rostered, agreed shifts and confirm the wording with the client before it is published.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page has no simple way-to-contact comparison, which would make it easy for answer engines to extract the right channel for each need.",
+        "fix": "Optionally add a small semantic table under 'Which Way Should I Contact You?' showing phone, email, form, referral and interpreter, each with when to use it and the expected reply time.",
+        "rule": "M14"
+      }
+    ],
+    "auditedAt": "2026-12-24T05:08:08.744Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "contact ahsan care",
+      "from": "title"
+    }
+  },
+  "pg-5": {
+    "pageId": "pg-5",
+    "path": "/ndis-assist-personal-activities",
+    "score": 80,
+    "summary": "A strong, page-specific personal care money page with a real NDIS price table and clear answer-first sections, held back by unverified policy and capability claims, a keyword-stuffed sentence, a meta that omits Melbourne, and missing contextual links to sibling services it touches.",
+    "suggestedMeta": "NDIS personal care at home in Melbourne: help with showering, dressing, toileting and transfers, with a female or male worker on request. Call Ahsan Care.",
+    "schemaRecommendation": "Keep Service with serviceType Assistance with Daily Personal Activities and areaServed Melbourne, referencing the single Organization/LocalBusiness entity by @id. Keep BreadcrumbList as Home > In-Home Disability Support > Personal Care. Build FAQPage verbatim from the visible Personal Care Questions answers. Do not reuse the /ndis-home-care Service name, description or Sydney area.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "Policy claims (unregistered providers get lower caps from 1 January 2027, a paused 2027-28 price cap and indexation increase, a schedule effective 1 December 2026) are not in the client facts, and the effective date is unusual for an NDIS pricing schedule.",
+        "fix": "Verify each date and policy change against the current NDIS Pricing Arrangements and Price Limits, with the client and the NDIA source, before publishing. Remove any claim that cannot be confirmed.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The hourly price limits ($73.58, $81.07, $103.54, $133.50, $163.46) are presented as current figures without a confirmed source date or a guide-only note in the table caption.",
+        "fix": "Check every figure against the official NDIS pricing schedule and add a visible note in the caption: price limits only, guide only, not a quote, your service agreement sets the rate.",
+        "rule": "M14/2.20"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "Capability claims (morning, evening, weekend and public holiday shifts, language-matched and gender-matched workers, matching a preference for every shift) go beyond the confirmed Mon-Fri 9-5 office hours.",
+        "fix": "Confirm each shift time and worker-matching capability with the client, and soften or remove any claim the client cannot deliver.",
+        "rule": "M21/2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The specific registration group claim (registered to assist personal activities) and the high-intensity scope statement are not in the client facts, which confirm only Registered NDIS Provider.",
+        "fix": "Verify the registration groups with the client and the NDIS Commission provider register, then show the registration number once confirmed.",
+        "rule": "M16/M21"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The sentence 'If you have looked up assistance with daily life NDIS support or daily personal activities NDIS funding, this is the same support under its NDIS names' exists only to hold keywords.",
+        "fix": "Delete it and work those terms naturally into the definition paragraph about how the NDIS names and funds this support.",
+        "rule": "M22 KEYWORD_STUF"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description omits Melbourne and the brand, so it does not reinforce the page's own keyword and location.",
+        "fix": "Use the suggested meta, which leads with NDIS personal care at home in Melbourne and ends with a call to Ahsan Care.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The Meal Assistance H3 touches the topic owned by /ndis-meal-preparation but does not link to it.",
+        "fix": "Keep the section short, focused on help with eating and drinking, and add one in-prose link with the anchor 'NDIS meal preparation' to /ndis-meal-preparation.",
+        "rule": "M12/M11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The Living Alone section risks overlapping /ndis-overnight-support if it discusses overnight or sleepover care.",
+        "fix": "Keep the section to daytime safety checks and link once with the anchor 'NDIS overnight support' to /ndis-overnight-support for overnight needs.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The anchor 'how NDIS cleaning works' is vague and does not match the target page's keyword, and 'finding the right support worker' paraphrases the /ndis-support-workers keyword.",
+        "fix": "Use the KET anchors verbatim, for example 'NDIS cleaning' to /ndis-cleaning and 'find the right NDIS support worker' to /ndis-support-workers, and confirm both are visibly styled.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The page does not mention the confirmed 10 years in business, shows no NDIS registration number and carries no real Google Business Profile reviews.",
+        "fix": "Add the 10 years of experience, the registration number once the client supplies it, and verified GBP review quotes word for word.",
+        "rule": "M16"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "FAQPage schema exists, but its match to the visible Personal Care Questions cannot be confirmed.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered FAQ text verbatim and re-check it after any FAQ edit.",
+        "rule": "M24"
+      }
+    ],
+    "auditedAt": "2026-12-24T05:08:44.538Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "ndis personal care at home in melbourne",
+      "from": "title"
+    }
+  },
+  "pg-6": {
+    "pageId": "pg-6",
+    "path": "/ndis-price-limits-common-fees-whats-normal-whats-not",
+    "score": 78,
+    "summary": "A strong, specific pricing guide with a real data table, Article and FAQPage schema and answer-first sections, held back by unverified external pricing claims, a team-only byline, a vague internal anchor and sections that drift onto topics sibling guides own.",
+    "schemaRecommendation": "Keep Article, WebPage, BreadcrumbList (Home > NDIS Guides > this page), Organization by @id with sameAs to the confirmed Facebook, Instagram and LinkedIn profiles, and FAQPage. Give Article a named Person author with a credential, plus datePublished and a dateModified matching the visible 15 December 2026 date. Regenerate FAQPage mainEntity verbatim from the visible Pricing Questions section, and do not add Service schema to this informational post.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states precise external figures and policy changes as fact, including $73.58 to $311.79 price limits, item numbers, the Pricing Schedule v1.1 date, the 6% and 20% caps for unregistered providers from 1 January 2027 and the 2027-28 price cap pause, and none of these come from the client facts.",
+        "fix": "Verify each figure, item code, effective date and policy change against the current official NDIS Pricing Schedule and NDIA announcements before publishing, and cite the exact source document and date checked beside the table.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The guide is bylined only as 'By the Ahsan Care team', with no named author or reviewer, no credential and no Person schema.",
+        "fix": "Add a named author or reviewer with a short credential byline (for example a support coordinator from the team, confirmed with the client) and matching Person schema with sameAs.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The link 'see our service page' uses a non-descriptive anchor for the personal care money page.",
+        "fix": "Reword the sentence so the anchor reads 'NDIS personal care at home' and links to /ndis-assist-personal-activities.",
+        "rule": "M9"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The 'Fees That Are Normal' section explains in detail how unregistered providers must charge lower caps, a topic owned by /what-is-an-ndis-provider ('registered vs unregistered ndis provider what changes').",
+        "fix": "Cut this to a one or two sentence summary and link to /what-is-an-ndis-provider with the anchor 'registered vs unregistered NDIS provider'.",
+        "rule": "M12"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "It is not possible to confirm that the FAQPage schema mirrors the visible 'Pricing Questions' answers verbatim, or that the FAQ meets the 6-question floor.",
+        "fix": "Regenerate FAQPage mainEntity from the rendered Pricing Questions text. Make sure there are at least 6 answer-first questions and that none repeats a question another guide answers.",
+        "rule": "M24"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The table and the time-category section price the night-time sleepover, which /ndis-overnight-support-explained owns, but the page gives no in-prose link to it.",
+        "fix": "Keep the single table row and add a short sentence linking to /ndis-overnight-support-explained, so the full sleepover explanation stays on that page.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The Travel, Cancellations and Short-Notice Changes section risks repeating cancellation and agreement clauses that /ndis-service-agreement covers clause by clause.",
+        "fix": "Keep the provider travel and cancellation pricing rules here, and refer readers to the service agreement guide for the agreement wording instead of restating it.",
+        "rule": "M32"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The page discusses support worker hourly rates and what workers are paid but does not link to the commercial page that owns hiring a support worker.",
+        "fix": "Where the worker cost model is discussed, add a contextual link with the anchor 'find the right NDIS support worker' to /ndis-support-workers, and record it in the KET.",
+        "rule": "M11"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The closing line of the opening section, 'Understanding these NDIS costs is the first step to making your plan last', is filler that adds no information.",
+        "fix": "Replace it with a concrete point, such as how to compare a quoted rate against the limit for your plan management type.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The data table sits under a statement heading rather than a question-style heading, which weakens snippet and AI extraction.",
+        "fix": "Retitle the H2 as a question, for example 'What Do NDIS Support Workers Cost by Time of Day?', and keep it a semantic table.",
+        "rule": "M14"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "There is a stray space before the full stop after the link text 'household tasks .'.",
+        "fix": "Remove the space so the link sits directly before the full stop.",
+        "rule": "M26"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page shows a 'Last updated' date but, as a fast-changing pricing guide, it does not say which schedule version the reader should check against if this page falls behind.",
+        "fix": "Add a short note under the Key Takeaways naming the schedule version used, and commit to updating the page when the NDIA publishes its revised travel and cancellation guidance.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-24T05:09:15.401Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "ndis price limits and support worker rates explained",
+      "from": "title"
+    }
   }
 }
